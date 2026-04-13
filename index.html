@@ -1,0 +1,1201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Productivity Shastra — Premium Email Templates</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   PREVIEW SHELL — not part of email HTML
+============================================================ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --red:    #C8102E;
+  --red-dk: #9B0C22;
+  --black:  #0C0C0C;
+  --ink:    #1A1A1A;
+  --grey-dk:#3A3A3A;
+  --grey:   #6B6B6B;
+  --grey-lt:#B0B0B0;
+  --silver: #D8D8D8;
+  --cream:  #F5F4F1;
+  --white:  #FFFFFF;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--black);
+  color: var(--white);
+  min-height: 100vh;
+}
+
+/* TOPBAR */
+.topbar {
+  position: sticky; top: 0; z-index: 200;
+  background: var(--ink);
+  border-bottom: 1px solid #2a2a2a;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 28px;
+  height: 52px;
+}
+.topbar-brand {
+  display: flex; align-items: center; gap: 14px;
+}
+.topbar-brand .wordmark {
+  font-family: 'Playfair Display', serif;
+  font-size: 14px; font-weight: 700; letter-spacing: 1px;
+  color: var(--white);
+}
+.topbar-brand .tag {
+  font-size: 10px; color: var(--grey);
+  letter-spacing: 2px; text-transform: uppercase;
+}
+.topbar-hint {
+  font-size: 11px; color: var(--grey);
+  letter-spacing: 1px;
+}
+
+/* LAYOUT */
+.shell { display: flex; min-height: calc(100vh - 52px); }
+
+/* SIDEBAR */
+.sidebar {
+  width: 240px; min-width: 240px;
+  background: #111111;
+  border-right: 1px solid #222;
+  position: sticky; top: 52px;
+  height: calc(100vh - 52px);
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #333 #111;
+}
+.sidebar::-webkit-scrollbar { width: 4px; }
+.sidebar::-webkit-scrollbar-track { background: #111; }
+.sidebar::-webkit-scrollbar-thumb { background: #333; border-radius: 2px; }
+
+.week-header {
+  padding: 16px 20px 6px;
+  font-size: 9px; letter-spacing: 3px; text-transform: uppercase;
+  color: var(--red);
+  font-family: 'DM Sans', sans-serif; font-weight: 500;
+  border-top: 1px solid #1e1e1e;
+}
+.week-header:first-child { border-top: none; }
+
+.day-btn {
+  display: block; width: 100%;
+  padding: 10px 20px 10px 28px;
+  background: transparent; border: none; border-left: 2px solid transparent;
+  cursor: pointer; text-align: left;
+  transition: all 0.15s ease;
+  position: relative;
+}
+.day-btn:hover { background: #191919; border-left-color: #444; }
+.day-btn.active { background: #181010; border-left-color: var(--red); }
+.day-btn .d-label {
+  font-size: 9px; letter-spacing: 2px; text-transform: uppercase;
+  color: var(--grey); margin-bottom: 3px;
+  font-family: 'DM Sans', sans-serif;
+}
+.day-btn.active .d-label { color: var(--red); }
+.day-btn .d-title {
+  font-size: 11px; color: #888; line-height: 1.4;
+  font-family: 'DM Sans', sans-serif;
+}
+.day-btn.active .d-title { color: #ccc; }
+
+/* MAIN PREVIEW */
+.preview-area {
+  flex: 1;
+  background: #E8E7E4;
+  padding: 36px 40px;
+  overflow-y: auto;
+}
+
+.copy-row {
+  max-width: 600px; margin: 0 auto 12px;
+  display: flex; justify-content: flex-end; gap: 10px;
+}
+.copy-btn {
+  background: var(--red); color: var(--white);
+  border: none; padding: 8px 20px;
+  font-family: 'DM Sans', sans-serif; font-size: 11px;
+  letter-spacing: 1.5px; text-transform: uppercase;
+  cursor: pointer; transition: background 0.2s;
+}
+.copy-btn:hover { background: var(--red-dk); }
+.copy-btn.success { background: #1a7a44; }
+
+.email-block { display: none; }
+.email-block.active { display: block; }
+
+/* ============================================================
+   EMAIL DESIGN SYSTEM
+   (Copy these styles into Brevo's HTML editor)
+============================================================ */
+.ps-wrap {
+  max-width: 600px; margin: 0 auto;
+  background: var(--white);
+  font-family: 'Georgia', 'Times New Roman', serif;
+  box-shadow: 0 20px 80px rgba(0,0,0,0.25);
+}
+
+/* — HEADER — */
+.ps-hd {
+  background: var(--black);
+  padding: 0;
+}
+.ps-hd-top {
+  display: flex; align-items: stretch;
+  border-bottom: 1px solid #1e1e1e;
+}
+.ps-hd-brand {
+  padding: 22px 28px;
+  border-right: 1px solid #1e1e1e;
+  flex: 1;
+}
+.ps-hd-name {
+  font-family: 'Playfair Display', 'Georgia', serif;
+  font-size: 18px; font-weight: 700; letter-spacing: 1px;
+  color: var(--white);
+}
+.ps-hd-tagline {
+  font-size: 9px; letter-spacing: 3px; text-transform: uppercase;
+  color: #555; margin-top: 4px;
+  font-family: 'DM Sans', 'Arial', sans-serif;
+}
+.ps-hd-meta {
+  padding: 22px 28px;
+  display: flex; flex-direction: column; justify-content: center; align-items: flex-end;
+  gap: 4px;
+}
+.ps-hd-day {
+  font-size: 9px; letter-spacing: 3px; text-transform: uppercase;
+  color: var(--red);
+  font-family: 'DM Sans', 'Arial', sans-serif; font-weight: 500;
+}
+.ps-hd-date {
+  font-size: 11px; color: #555;
+  font-family: 'DM Sans', 'Arial', sans-serif;
+}
+.ps-red-rule { height: 2px; background: var(--red); }
+
+/* — HERO — */
+.ps-hero {
+  background: var(--ink);
+  padding: 44px 40px 40px;
+  position: relative;
+  overflow: hidden;
+}
+.ps-hero::before {
+  content: '';
+  position: absolute; top: 0; right: 0;
+  width: 180px; height: 180px;
+  border: 1px solid #1e1e1e;
+  border-radius: 50%;
+  transform: translate(60px, -60px);
+}
+.ps-hero-kicker {
+  font-family: 'DM Sans', 'Arial', sans-serif;
+  font-size: 9px; letter-spacing: 4px; text-transform: uppercase;
+  color: var(--red); margin-bottom: 16px;
+  display: flex; align-items: center; gap: 10px;
+}
+.ps-hero-kicker::after {
+  content: ''; flex: 1; height: 1px; background: #2a2a2a; max-width: 80px;
+}
+.ps-hero-title {
+  font-family: 'Playfair Display', 'Georgia', serif;
+  font-size: 28px; line-height: 1.3; font-weight: 700;
+  color: var(--white);
+}
+.ps-hero-title em { color: var(--red); font-style: normal; }
+
+/* — BODY — */
+.ps-body { padding: 40px; background: var(--white); }
+
+.ps-p {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  color: #333; font-size: 15px; line-height: 1.8; margin-bottom: 18px;
+}
+.ps-p strong { color: var(--ink); }
+.ps-p em { color: var(--grey-dk); }
+
+/* Section heading */
+.ps-sh {
+  font-family: 'DM Sans', 'Arial', sans-serif;
+  font-size: 9px; letter-spacing: 4px; text-transform: uppercase;
+  color: var(--grey); margin: 32px 0 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--silver);
+  display: flex; align-items: center; gap: 12px;
+}
+.ps-sh span {
+  display: inline-block; width: 6px; height: 6px;
+  background: var(--red); border-radius: 50%; flex-shrink: 0;
+}
+
+/* Pull quote */
+.ps-quote {
+  margin: 32px 0;
+  padding: 28px 32px;
+  background: var(--cream);
+  border-left: 3px solid var(--red);
+  position: relative;
+}
+.ps-quote::before {
+  content: '\201C';
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 72px; line-height: 1;
+  color: var(--red); opacity: 0.15;
+  position: absolute; top: 8px; left: 20px;
+  pointer-events: none;
+}
+.ps-quote-text {
+  font-family: 'Cormorant Garamond', 'Georgia', serif;
+  font-size: 19px; line-height: 1.6; font-style: italic;
+  color: var(--ink);
+  position: relative; z-index: 1;
+}
+.ps-quote-attr {
+  font-family: 'DM Sans', 'Arial', sans-serif;
+  font-size: 10px; letter-spacing: 2px; text-transform: uppercase;
+  color: var(--grey); margin-top: 12px;
+}
+.ps-quote-attr strong { color: var(--red); }
+
+/* Steps */
+.ps-steps { list-style: none; margin: 16px 0; padding: 0; }
+.ps-steps li {
+  display: flex; gap: 16px; align-items: flex-start;
+  padding: 14px 0; border-bottom: 1px solid #f0f0ee;
+  font-family: 'Georgia', serif; font-size: 15px; color: #333; line-height: 1.65;
+}
+.ps-steps li:last-child { border-bottom: none; }
+.ps-step-n {
+  flex-shrink: 0; width: 26px; height: 26px;
+  border: 1px solid var(--red); color: var(--red);
+  font-family: 'DM Sans', 'Arial', sans-serif;
+  font-size: 11px; font-weight: 600; letter-spacing: 0.5px;
+  display: flex; align-items: center; justify-content: center;
+  margin-top: 2px;
+}
+
+/* Callout */
+.ps-callout {
+  margin: 28px 0; padding: 20px 24px;
+  border: 1px solid var(--silver);
+  border-top: 2px solid var(--red);
+  background: #fafafa;
+}
+.ps-callout p {
+  font-family: 'DM Sans', 'Arial', sans-serif;
+  font-size: 13px; color: var(--grey-dk); line-height: 1.65; margin: 0;
+}
+
+/* Story box */
+.ps-story {
+  margin: 20px 0; padding: 20px 24px;
+  background: var(--cream);
+  border-top: 2px solid var(--ink);
+}
+.ps-story-tag {
+  font-family: 'DM Sans', 'Arial', sans-serif;
+  font-size: 9px; letter-spacing: 3px; text-transform: uppercase;
+  color: var(--grey); margin-bottom: 6px;
+}
+.ps-story-sub {
+  font-family: 'DM Sans', 'Arial', sans-serif;
+  font-size: 12px; color: var(--grey-lt);
+}
+
+/* Quiz */
+.ps-quiz-wrap { margin: 16px 0; }
+.ps-q-label {
+  font-family: 'DM Sans', 'Arial', sans-serif;
+  font-size: 10px; letter-spacing: 2px; text-transform: uppercase;
+  color: var(--red); margin-bottom: 10px;
+}
+.ps-quiz {
+  border: 1px solid var(--silver); background: #fafafa; padding: 20px 22px; margin-bottom: 14px;
+}
+.ps-quiz .q {
+  font-family: 'Georgia', serif; font-size: 15px;
+  color: var(--ink); font-weight: bold; margin-bottom: 14px; line-height: 1.5;
+}
+.ps-opt {
+  display: flex; align-items: flex-start; gap: 12px;
+  padding: 8px 0; border-bottom: 1px solid #efefef;
+  font-family: 'DM Sans', 'Arial', sans-serif; font-size: 13px; color: #444; line-height: 1.4;
+}
+.ps-opt:last-child { border-bottom: none; }
+.ps-opt-letter {
+  flex-shrink: 0; width: 20px; height: 20px;
+  border: 1px solid var(--silver);
+  font-size: 10px; font-weight: 600; letter-spacing: 0.5px;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--grey); margin-top: 1px;
+}
+
+/* Thought questions */
+.ps-tq {
+  font-family: 'Cormorant Garamond', 'Georgia', serif;
+  font-size: 21px; font-style: italic; line-height: 1.55;
+  color: var(--ink); padding: 20px 0 20px 24px;
+  border-left: 2px solid var(--red);
+  margin: 24px 0;
+}
+
+/* Divider */
+.ps-div {
+  display: flex; align-items: center; gap: 16px;
+  margin: 28px 0;
+}
+.ps-div::before, .ps-div::after {
+  content: ''; flex: 1; height: 1px; background: var(--silver);
+}
+.ps-div-dot { width: 4px; height: 4px; background: var(--red); border-radius: 50%; }
+
+/* — CTA — */
+.ps-cta {
+  background: var(--ink);
+  padding: 40px;
+  text-align: center;
+}
+.ps-cta-pre {
+  font-family: 'DM Sans', 'Arial', sans-serif;
+  font-size: 10px; letter-spacing: 3px; text-transform: uppercase;
+  color: #555; margin-bottom: 10px;
+}
+.ps-cta-heading {
+  font-family: 'Playfair Display', 'Georgia', serif;
+  font-size: 20px; color: var(--white); margin-bottom: 24px;
+}
+.ps-cta-btn {
+  display: inline-block;
+  background: var(--red); color: var(--white);
+  padding: 14px 40px;
+  font-family: 'DM Sans', 'Arial', sans-serif;
+  font-size: 11px; letter-spacing: 3px; text-transform: uppercase; font-weight: 600;
+  text-decoration: none;
+}
+
+/* — FOOTER — */
+.ps-ft {
+  background: #080808;
+  padding: 28px 40px;
+}
+.ps-ft-rule { height: 1px; background: #1a1a1a; margin-bottom: 20px; }
+.ps-ft-p {
+  font-family: 'DM Sans', 'Arial', sans-serif;
+  font-size: 11px; color: #444; line-height: 1.9; text-align: center;
+}
+.ps-ft-p a { color: var(--red); text-decoration: none; }
+
+/* closing note */
+.ps-closing {
+  font-family: 'Cormorant Garamond', 'Georgia', serif;
+  font-size: 14px; color: var(--grey-lt); font-style: italic;
+  text-align: center; padding: 20px 0 4px;
+}
+
+</style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="topbar-brand">
+    <div>
+      <div class="wordmark">Productivity Shastra</div>
+      <div class="tag">Premium Email Templates · 24 Emails · 4 Weeks</div>
+    </div>
+  </div>
+  <div class="topbar-hint">Click a day → Preview → Copy HTML → Paste in Brevo</div>
+</div>
+
+<!-- SHELL -->
+<div class="shell">
+
+<!-- SIDEBAR -->
+<nav class="sidebar">
+  <div class="week-header">Week 1 &nbsp;·&nbsp; Apr 7–12</div>
+  <button class="day-btn active" onclick="show('w1mon',this)"><div class="d-label">Monday</div><div class="d-title">The #1 Mistake Killing Productivity</div></button>
+  <button class="day-btn" onclick="show('w1tue',this)"><div class="d-label">Tuesday</div><div class="d-title">Story: The Calendar Crisis</div></button>
+  <button class="day-btn" onclick="show('w1wed',this)"><div class="d-label">Wednesday</div><div class="d-title">Concept: 1x to 8x Formula</div></button>
+  <button class="day-btn" onclick="show('w1thu',this)"><div class="d-label">Thursday</div><div class="d-title">Quiz: Where Does Time Go?</div></button>
+  <button class="day-btn" onclick="show('w1fri',this)"><div class="d-label">Friday</div><div class="d-title">World × Take: Busyness Myth</div></button>
+  <button class="day-btn" onclick="show('w1sat',this)"><div class="d-label">Saturday</div><div class="d-title">Questions: Your 168 Hours</div></button>
+
+  <div class="week-header">Week 2 &nbsp;·&nbsp; Apr 14–19</div>
+  <button class="day-btn" onclick="show('w2mon',this)"><div class="d-label">Monday</div><div class="d-title">Mistake: Saying Yes to Everyone</div></button>
+  <button class="day-btn" onclick="show('w2tue',this)"><div class="d-label">Tuesday</div><div class="d-title">Story: Rahul's Firefighting Trap</div></button>
+  <button class="day-btn" onclick="show('w2wed',this)"><div class="d-label">Wednesday</div><div class="d-title">Concept: The Power of No</div></button>
+  <button class="day-btn" onclick="show('w2thu',this)"><div class="d-label">Thursday</div><div class="d-title">Quiz: Planner or Doer?</div></button>
+  <button class="day-btn" onclick="show('w2fri',this)"><div class="d-label">Friday</div><div class="d-title">World × Take: Hustle Culture Lie</div></button>
+  <button class="day-btn" onclick="show('w2sat',this)"><div class="d-label">Saturday</div><div class="d-title">Questions: Sales & Risk</div></button>
+
+  <div class="week-header">Week 3 &nbsp;·&nbsp; Apr 21–26</div>
+  <button class="day-btn" onclick="show('w3mon',this)"><div class="d-label">Monday</div><div class="d-title">Mistake: Effort ≠ Results</div></button>
+  <button class="day-btn" onclick="show('w3tue',this)"><div class="d-label">Tuesday</div><div class="d-title">Story: Priya's Sales Breakthrough</div></button>
+  <button class="day-btn" onclick="show('w3wed',this)"><div class="d-label">Wednesday</div><div class="d-title">Concept: Schedule = Commitment</div></button>
+  <button class="day-btn" onclick="show('w3thu',this)"><div class="d-label">Thursday</div><div class="d-title">Quiz: Your Selling Attitude</div></button>
+  <button class="day-btn" onclick="show('w3fri',this)"><div class="d-label">Friday</div><div class="d-title">World × Take: AI & Human Work</div></button>
+  <button class="day-btn" onclick="show('w3sat',this)"><div class="d-label">Saturday</div><div class="d-title">Questions: Growth vs Survival</div></button>
+
+  <div class="week-header">Week 4 &nbsp;·&nbsp; Apr 28–May 3</div>
+  <button class="day-btn" onclick="show('w4mon',this)"><div class="d-label">Monday</div><div class="d-title">Mistake: Delegating Without Outcomes</div></button>
+  <button class="day-btn" onclick="show('w4tue',this)"><div class="d-label">Tuesday</div><div class="d-title">Story: Vikram's Delegation Win</div></button>
+  <button class="day-btn" onclick="show('w4wed',this)"><div class="d-label">Wednesday</div><div class="d-title">Concept: Goals in Past Tense</div></button>
+  <button class="day-btn" onclick="show('w4thu',this)"><div class="d-label">Thursday</div><div class="d-title">Quiz: Your Customer Mindset</div></button>
+  <button class="day-btn" onclick="show('w4fri',this)"><div class="d-label">Friday</div><div class="d-title">World × Take: Time Poverty</div></button>
+  <button class="day-btn" onclick="show('w4sat',this)"><div class="d-label">Saturday</div><div class="d-title">Questions: Your 2026 Game</div></button>
+</nav>
+
+<!-- PREVIEW AREA -->
+<main class="preview-area">
+
+<!-- ==================================================
+  REUSABLE EMAIL COMPONENT LEGEND:
+  .ps-wrap         → outer email wrapper (600px)
+  .ps-hd           → header (black bar with brand + day)
+  .ps-red-rule     → 2px red line
+  .ps-hero         → dark hero with kicker + headline
+  .ps-body         → white content area
+  .ps-sh           → section heading
+  .ps-p            → body paragraph
+  .ps-quote        → pull quote box
+  .ps-steps        → numbered step list
+  .ps-callout      → highlighted callout box
+  .ps-story        → participant story intro box
+  .ps-quiz-wrap    → quiz container
+  .ps-tq           → thought question
+  .ps-cta          → dark CTA block
+  .ps-ft           → footer
+================================================== -->
+
+<!-- ██████████████ WEEK 1 ██████████████ -->
+
+<!-- W1 MON -->
+<div class="email-block active" id="w1mon">
+<div class="copy-row"><button class="copy-btn" onclick="copyEmail('w1mon',this)">⧉ &nbsp;Copy HTML for Brevo</button></div>
+<div class="ps-wrap">
+  <div class="ps-hd">
+    <div class="ps-hd-top">
+      <div class="ps-hd-brand"><div class="ps-hd-name">Productivity Shastra</div><div class="ps-hd-tagline">No Gyaan &nbsp;·&nbsp; Only Gain</div></div>
+      <div class="ps-hd-meta"><div class="ps-hd-day">Monday &nbsp;·&nbsp; Week 1</div><div class="ps-hd-date">April 7, 2026</div></div>
+    </div>
+    <div class="ps-red-rule"></div>
+  </div>
+  <div class="ps-hero">
+    <div class="ps-hero-kicker">1 Mistake &nbsp;·&nbsp; 1 Solution</div>
+    <div class="ps-hero-title">The Single Habit That Is <em>Silently Stealing</em> Your Most Productive Hours</div>
+  </div>
+  <div class="ps-body">
+    <p class="ps-p">Let me ask you something uncomfortable.</p>
+    <p class="ps-p">At the start of this week, did you write a <strong>to-do list?</strong></p>
+    <p class="ps-p">If you did — you just made the same mistake 98% of business owners make every single Monday. And it is costing you far more than you realise.</p>
+    <div class="ps-sh"><span></span>The Mistake</div>
+    <p class="ps-p">A to-do list has no time attached to it. It is a collection of intentions, not commitments. And intentions without time are simply a more organised form of procrastination.</p>
+    <div class="ps-quote">
+      <div class="ps-quote-text">"The best way to throw away time is a to-do list."</div>
+      <div class="ps-quote-attr">— <strong>Manan Vasa</strong></div>
+    </div>
+    <div class="ps-sh"><span></span>The Solution</div>
+    <p class="ps-p">Replace every to-do with a <strong>scheduled commitment.</strong> Before you write anything down, ask one question: <em>When, exactly, will I do this?</em> If you cannot answer — do not write it down. It is not a commitment.</p>
+    <ul class="ps-steps">
+      <li><div class="ps-step-n">1</div><div>Open your calendar right now — not your notes app, not a notebook. Your calendar.</div></li>
+      <li><div class="ps-step-n">2</div><div>Identify the <strong>3 highest-value actions</strong> for this week.</div></li>
+      <li><div class="ps-step-n">3</div><div>Block specific time for each — treat them like non-negotiable client meetings.</div></li>
+      <li><div class="ps-step-n">4</div><div>If it is not in the calendar, it does not exist. Accept that.</div></li>
+    </ul>
+    <div class="ps-callout"><p>💡 <strong>This week's experiment:</strong> Write zero to-dos that do not have a calendar slot. On Friday, count what you actually completed. The difference will surprise you.</p></div>
+    <div class="ps-div"><div class="ps-div-dot"></div><div class="ps-div-dot"></div><div class="ps-div-dot"></div></div>
+    <p class="ps-closing">Tomorrow: a participant who was always busy — and never productive.</p>
+  </div>
+  <div class="ps-cta"><div class="ps-cta-pre">Ready to implement — not just know?</div><div class="ps-cta-heading">Join the Free 3.5-Hour Workshop</div><a class="ps-cta-btn" href="https://productivityshastra.com/">Register Now →</a></div>
+  <div class="ps-ft"><div class="ps-ft-rule"></div><p class="ps-ft-p">© Productivity Shastra &nbsp;·&nbsp; Altus Corp &nbsp;·&nbsp; <a href="https://productivityshastra.com/">productivityshastra.com</a><br>+91 91366 10410 &nbsp;·&nbsp; <a href="mailto:support@unleased.in">support@unleased.in</a><br><a href="#">Unsubscribe</a> &nbsp;·&nbsp; <a href="#">View in browser</a></p></div>
+</div>
+</div>
+
+<!-- W1 TUE -->
+<div class="email-block" id="w1tue">
+<div class="copy-row"><button class="copy-btn" onclick="copyEmail('w1tue',this)">⧉ &nbsp;Copy HTML for Brevo</button></div>
+<div class="ps-wrap">
+  <div class="ps-hd"><div class="ps-hd-top"><div class="ps-hd-brand"><div class="ps-hd-name">Productivity Shastra</div><div class="ps-hd-tagline">No Gyaan &nbsp;·&nbsp; Only Gain</div></div><div class="ps-hd-meta"><div class="ps-hd-day">Tuesday &nbsp;·&nbsp; Week 1</div><div class="ps-hd-date">April 8, 2026</div></div></div><div class="ps-red-rule"></div></div>
+  <div class="ps-hero">
+    <div class="ps-hero-kicker">Participant Story</div>
+    <div class="ps-hero-title">He Had a Full Calendar and <em>Zero Results.</em> Here Is What Changed.</div>
+  </div>
+  <div class="ps-body">
+    <div class="ps-story"><div class="ps-story-tag">Real Story &nbsp;·&nbsp; Name Changed for Privacy</div><div class="ps-story-sub">Area: Business &amp; Time Management</div></div>
+    <p class="ps-p">Arjun runs a mid-sized trading business. When he first joined Productivity Shastra, he told Manan: <em>"I am always busy. Meetings from 9am to 8pm. But at the end of the month, nothing moves."</em></p>
+    <p class="ps-p">Sound familiar?</p>
+    <div class="ps-sh"><span></span>What We Found</div>
+    <p class="ps-p">Arjun was confusing <strong>activity with output.</strong> His calendar was full — but full of other people's priorities. He was running someone else's agenda while his own goals sat waiting, day after day.</p>
+    <div class="ps-quote"><div class="ps-quote-text">"If I am not spending my time to fulfil my goals, someone else will use me to fulfil theirs."</div><div class="ps-quote-attr">— <strong>Manan Vasa</strong></div></div>
+    <div class="ps-sh"><span></span>What We Did</div>
+    <p class="ps-p">We introduced the <strong>100-Hour Week framework.</strong> Of the 100 usable hours in a week, we asked Arjun to protect exactly 3 hours daily — non-negotiably — for sales and collection. Everything else came second.</p>
+    <div class="ps-sh"><span></span>The Result</div>
+    <p class="ps-p">Within 6 weeks, collections improved by 40%. He did not work more hours. He simply directed existing time toward what actually moved the needle.</p>
+    <div class="ps-callout"><p>🎯 <strong>Your question for today:</strong> Of the hours you spent last week — how many were on <em>your</em> top priority? And how many were spent on someone else's urgency?</p></div>
+    <div class="ps-div"><div class="ps-div-dot"></div><div class="ps-div-dot"></div><div class="ps-div-dot"></div></div>
+    <p class="ps-closing">Tomorrow: the formula that takes you from 1x to 8x output.</p>
+  </div>
+  <div class="ps-cta"><div class="ps-cta-pre">Want your own story to look like Arjun's?</div><div class="ps-cta-heading">Join the Free Workshop — Register Now</div><a class="ps-cta-btn" href="https://productivityshastra.com/">Claim Your Seat →</a></div>
+  <div class="ps-ft"><div class="ps-ft-rule"></div><p class="ps-ft-p">© Productivity Shastra &nbsp;·&nbsp; <a href="https://productivityshastra.com/">productivityshastra.com</a> &nbsp;·&nbsp; <a href="#">Unsubscribe</a></p></div>
+</div>
+</div>
+
+<!-- W1 WED -->
+<div class="email-block" id="w1wed">
+<div class="copy-row"><button class="copy-btn" onclick="copyEmail('w1wed',this)">⧉ &nbsp;Copy HTML for Brevo</button></div>
+<div class="ps-wrap">
+  <div class="ps-hd"><div class="ps-hd-top"><div class="ps-hd-brand"><div class="ps-hd-name">Productivity Shastra</div><div class="ps-hd-tagline">No Gyaan &nbsp;·&nbsp; Only Gain</div></div><div class="ps-hd-meta"><div class="ps-hd-day">Wednesday &nbsp;·&nbsp; Week 1</div><div class="ps-hd-date">April 9, 2026</div></div></div><div class="ps-red-rule"></div></div>
+  <div class="ps-hero">
+    <div class="ps-hero-kicker">Concept &nbsp;·&nbsp; With Proof</div>
+    <div class="ps-hero-title">The Formula That Can Take You From <em>1x to 8x</em> — Without Working More Hours</div>
+  </div>
+  <div class="ps-body">
+    <p class="ps-p">Most people believe productivity means working harder. It does not. It means producing <strong>more results with less time and less effort.</strong> Here is the precise formula:</p>
+    <div class="ps-quote"><div class="ps-quote-text" style="font-size:22px; font-style:normal; letter-spacing:0.5px;">Productivity = Results ÷ (Time × Effort)</div><div class="ps-quote-attr">— The PS Framework</div></div>
+    <div class="ps-sh"><span></span>The Mathematics That Will Wake You Up</div>
+    <p class="ps-p"><strong>Where most business owners are today:</strong><br>100 results ÷ (10 time × 10 effort) = <strong style="color:#C8102E; font-size:17px;">1×</strong></p>
+    <p class="ps-p"><strong>Where our participants reach within 3 months:</strong><br>200 results ÷ (5 time × 5 effort) = <strong style="color:#C8102E; font-size:17px;">8×</strong></p>
+    <p class="ps-p">Same person. Same business. <strong>Eight times the output.</strong></p>
+    <div class="ps-sh"><span></span>How Is That Possible?</div>
+    <ul class="ps-steps">
+      <li><div class="ps-step-n">1</div><div><strong>Focus:</strong> You stop spreading across 20 tasks and commit to the 3 that directly generate revenue.</div></li>
+      <li><div class="ps-step-n">2</div><div><strong>Delegation:</strong> Work flows through others, multiplying your effective hours without adding your time.</div></li>
+      <li><div class="ps-step-n">3</div><div><strong>Purpose:</strong> Every action is tied to a clear outcome — no motion without direction.</div></li>
+    </ul>
+    <div class="ps-callout"><p>🔬 <strong>The proof is real:</strong> Over 94% of PS participants report saving 2–3 hours daily. 89% double or triple their results within 90 days. Over 1,200 people. Over 160 industries.</p></div>
+    <div class="ps-div"><div class="ps-div-dot"></div><div class="ps-div-dot"></div><div class="ps-div-dot"></div></div>
+    <p class="ps-closing">Tomorrow: a quiz to find out exactly where your time is actually going.</p>
+  </div>
+  <div class="ps-cta"><div class="ps-cta-pre">Learn the full framework — free.</div><div class="ps-cta-heading">3.5 Hours. No Cost. Real Results.</div><a class="ps-cta-btn" href="https://productivityshastra.com/">Register for Free →</a></div>
+  <div class="ps-ft"><div class="ps-ft-rule"></div><p class="ps-ft-p">© Productivity Shastra &nbsp;·&nbsp; <a href="https://productivityshastra.com/">productivityshastra.com</a> &nbsp;·&nbsp; <a href="#">Unsubscribe</a></p></div>
+</div>
+</div>
+
+<!-- W1 THU -->
+<div class="email-block" id="w1thu">
+<div class="copy-row"><button class="copy-btn" onclick="copyEmail('w1thu',this)">⧉ &nbsp;Copy HTML for Brevo</button></div>
+<div class="ps-wrap">
+  <div class="ps-hd"><div class="ps-hd-top"><div class="ps-hd-brand"><div class="ps-hd-name">Productivity Shastra</div><div class="ps-hd-tagline">No Gyaan &nbsp;·&nbsp; Only Gain</div></div><div class="ps-hd-meta"><div class="ps-hd-day">Thursday &nbsp;·&nbsp; Week 1</div><div class="ps-hd-date">April 10, 2026</div></div></div><div class="ps-red-rule"></div></div>
+  <div class="ps-hero"><div class="ps-hero-kicker">Survey &nbsp;·&nbsp; Self Diagnosis</div><div class="ps-hero-title">Do You Actually Know <em>Where Your Time Goes?</em> Let's Find Out.</div></div>
+  <div class="ps-body">
+    <p class="ps-p">Three honest questions. No right answers — only revealing ones. Be as truthful as you would be in a private journal.</p>
+    <div class="ps-quiz-wrap">
+      <div class="ps-q-label">Question 01</div>
+      <div class="ps-quiz">
+        <div class="q">On Monday morning, do you know exactly what you will be doing on Thursday?</div>
+        <div class="ps-opt"><div class="ps-opt-letter">A</div><div>Yes — it is all blocked in my calendar with specific outcomes.</div></div>
+        <div class="ps-opt"><div class="ps-opt-letter">B</div><div>Roughly — I have a general sense of the week.</div></div>
+        <div class="ps-opt"><div class="ps-opt-letter">C</div><div>Not really — I take each day as it arrives.</div></div>
+        <div class="ps-opt"><div class="ps-opt-letter">D</div><div>No — Thursday always surprises me.</div></div>
+      </div>
+      <div class="ps-q-label">Question 02</div>
+      <div class="ps-quiz">
+        <div class="q">How many hours last week did you spend on sales or direct revenue-generating activity?</div>
+        <div class="ps-opt"><div class="ps-opt-letter">A</div><div>More than 15 hours — it's my protected daily block.</div></div>
+        <div class="ps-opt"><div class="ps-opt-letter">B</div><div>8–15 hours — reasonably consistent.</div></div>
+        <div class="ps-opt"><div class="ps-opt-letter">C</div><div>3–8 hours — it keeps getting pushed out.</div></div>
+        <div class="ps-opt"><div class="ps-opt-letter">D</div><div>Less than 3 hours — I was "too busy."</div></div>
+      </div>
+      <div class="ps-q-label">Question 03</div>
+      <div class="ps-quiz">
+        <div class="q">When something urgent arrives, what happens to your planned work?</div>
+        <div class="ps-opt"><div class="ps-opt-letter">A</div><div>I protect the schedule and handle urgencies in their own block.</div></div>
+        <div class="ps-opt"><div class="ps-opt-letter">B</div><div>I reschedule my planned work and manage the urgency first.</div></div>
+        <div class="ps-opt"><div class="ps-opt-letter">C</div><div>My planned work quietly disappears that day.</div></div>
+        <div class="ps-opt"><div class="ps-opt-letter">D</div><div>What planned work?</div></div>
+      </div>
+    </div>
+    <div class="ps-quote"><div class="ps-quote-text">"98% of the world does not know on a Monday what they will do on a Thursday."</div><div class="ps-quote-attr">— <strong>Manan Vasa</strong></div></div>
+    <div class="ps-sh"><span></span>Your Diagnosis</div>
+    <p class="ps-p"><strong>Mostly A:</strong> You are operating like a professional. Keep tightening the system.<br><strong>Mostly B–C:</strong> You have awareness but your calendar needs more discipline than intention.<br><strong>Mostly D:</strong> Your time is being managed by everyone else. The workshop was made for exactly this.</p>
+    <div class="ps-callout"><p>📩 <strong>Reply to this email</strong> with your honest score. We read every reply — and you may find your story featured next Tuesday.</p></div>
+  </div>
+  <div class="ps-cta"><div class="ps-cta-pre">Ready to own your schedule completely?</div><div class="ps-cta-heading">Join the Free Productivity Shastra Workshop</div><a class="ps-cta-btn" href="https://productivityshastra.com/">Register Now →</a></div>
+  <div class="ps-ft"><div class="ps-ft-rule"></div><p class="ps-ft-p">© Productivity Shastra &nbsp;·&nbsp; <a href="https://productivityshastra.com/">productivityshastra.com</a> &nbsp;·&nbsp; <a href="#">Unsubscribe</a></p></div>
+</div>
+</div>
+
+<!-- W1 FRI -->
+<div class="email-block" id="w1fri">
+<div class="copy-row"><button class="copy-btn" onclick="copyEmail('w1fri',this)">⧉ &nbsp;Copy HTML for Brevo</button></div>
+<div class="ps-wrap">
+  <div class="ps-hd"><div class="ps-hd-top"><div class="ps-hd-brand"><div class="ps-hd-name">Productivity Shastra</div><div class="ps-hd-tagline">No Gyaan &nbsp;·&nbsp; Only Gain</div></div><div class="ps-hd-meta"><div class="ps-hd-day">Friday &nbsp;·&nbsp; Week 1</div><div class="ps-hd-date">April 11, 2026</div></div></div><div class="ps-red-rule"></div></div>
+  <div class="ps-hero"><div class="ps-hero-kicker">World &nbsp;·&nbsp; Our Take</div><div class="ps-hero-title">The World Is Celebrating <em>"Busyness."</em> We Think That Is Precisely the Problem.</div></div>
+  <div class="ps-body">
+    <p class="ps-p">Global workplace research consistently finds the same paradox: knowledge workers feel busy for over 80% of their working hours — yet only 40% of that time goes toward work that actually matters to their stated goals.</p>
+    <p class="ps-p">LinkedIn, Instagram, boardrooms — everywhere, exhaustion is worn as a medal. <em>"I haven't taken a holiday in two years."</em> <em>"I slept four hours."</em> <em>"I'm in seven meetings today."</em> These are said with pride.</p>
+    <div class="ps-sh"><span></span>Our Take</div>
+    <p class="ps-p">Being busy is not the same as being productive. Producing output is not the same as producing the <em>right</em> output. The real question is never <em>how much</em> are you doing — it is <strong>what is actually getting done, and does it move the needle?</strong></p>
+    <div class="ps-quote"><div class="ps-quote-text">"I don't want to know where you spent your time. I want to know: wherever you spent your time — what really happened? What did you achieve or fail to achieve?"</div><div class="ps-quote-attr">— <strong>Manan Vasa</strong></div></div>
+    <div class="ps-sh"><span></span>What Can Be Done</div>
+    <ul class="ps-steps">
+      <li><div class="ps-step-n">1</div><div>Measure your week by <strong>results produced</strong>, not by hours worked or effort expended.</div></li>
+      <li><div class="ps-step-n">2</div><div>At end of each day, ask one question: <em>"What tangible output did I produce today?"</em></div></li>
+      <li><div class="ps-step-n">3</div><div>If you cannot answer clearly — your busyness is misdirected energy, not productive work.</div></li>
+    </ul>
+    <div class="ps-callout"><p>🌍 The world will keep rewarding hustle. The top 1% of performers are not working more — they are working on the <strong>right things.</strong> That distinction is everything.</p></div>
+  </div>
+  <div class="ps-cta"><div class="ps-cta-pre">Work less. Produce more.</div><div class="ps-cta-heading">Learn the Make It Happen Framework — Free</div><a class="ps-cta-btn" href="https://productivityshastra.com/">Register Free →</a></div>
+  <div class="ps-ft"><div class="ps-ft-rule"></div><p class="ps-ft-p">© Productivity Shastra &nbsp;·&nbsp; <a href="https://productivityshastra.com/">productivityshastra.com</a> &nbsp;·&nbsp; <a href="#">Unsubscribe</a></p></div>
+</div>
+</div>
+
+<!-- W1 SAT -->
+<div class="email-block" id="w1sat">
+<div class="copy-row"><button class="copy-btn" onclick="copyEmail('w1sat',this)">⧉ &nbsp;Copy HTML for Brevo</button></div>
+<div class="ps-wrap">
+  <div class="ps-hd"><div class="ps-hd-top"><div class="ps-hd-brand"><div class="ps-hd-name">Productivity Shastra</div><div class="ps-hd-tagline">No Gyaan &nbsp;·&nbsp; Only Gain</div></div><div class="ps-hd-meta"><div class="ps-hd-day">Saturday &nbsp;·&nbsp; Week 1</div><div class="ps-hd-date">April 12, 2026</div></div></div><div class="ps-red-rule"></div></div>
+  <div class="ps-hero"><div class="ps-hero-kicker">Saturday Reflection</div><div class="ps-hero-title">Your 168 Hours. <em>What Are They Actually Saying</em> About You?</div></div>
+  <div class="ps-body">
+    <p class="ps-p">It is Saturday. Find a quiet ten minutes. These questions are not comfortable — that is entirely the point.</p>
+    <div class="ps-tq">"If someone tracked my last seven days — would they be able to tell what my number one goal is, based purely on how I spent my time?"</div>
+    <div class="ps-tq">"If I don't know what I am doing with my time — is this the biggest crime I am committing against myself and my business?"</div>
+    <div class="ps-tq">"Today is the first day of the rest of my life. What would I do differently, starting right now?"</div>
+    <div class="ps-tq">"How many of my 168 hours this week were truly mine — and how many belonged to other people's agendas?"</div>
+    <div class="ps-quote"><div class="ps-quote-text">"If you don't know what to do with your time, somebody else will."</div><div class="ps-quote-attr">— <strong>Manan Vasa</strong></div></div>
+    <div class="ps-callout"><p>✍️ <strong>Weekend practice:</strong> Write your answers honestly. Not to share — just to see clearly. What you discover about yourself in ten minutes of silence may be the most productive thing you do all week.</p></div>
+    <div class="ps-div"><div class="ps-div-dot"></div><div class="ps-div-dot"></div><div class="ps-div-dot"></div></div>
+    <p class="ps-closing">Week 1 complete. See you Monday with a brand new mistake — and its solution.</p>
+  </div>
+  <div class="ps-cta"><div class="ps-cta-pre">A purposeful week deserves a purposeful next step.</div><div class="ps-cta-heading">Deepen the Work. Join the Workshop.</div><a class="ps-cta-btn" href="https://productivityshastra.com/">Register Free →</a></div>
+  <div class="ps-ft"><div class="ps-ft-rule"></div><p class="ps-ft-p">© Productivity Shastra &nbsp;·&nbsp; <a href="https://productivityshastra.com/">productivityshastra.com</a> &nbsp;·&nbsp; <a href="#">Unsubscribe</a></p></div>
+</div>
+</div>
+
+<!-- ██████████████ WEEK 2 ██████████████ -->
+
+<!-- W2 MON -->
+<div class="email-block" id="w2mon">
+<div class="copy-row"><button class="copy-btn" onclick="copyEmail('w2mon',this)">⧉ &nbsp;Copy HTML for Brevo</button></div>
+<div class="ps-wrap">
+  <div class="ps-hd"><div class="ps-hd-top"><div class="ps-hd-brand"><div class="ps-hd-name">Productivity Shastra</div><div class="ps-hd-tagline">No Gyaan &nbsp;·&nbsp; Only Gain</div></div><div class="ps-hd-meta"><div class="ps-hd-day">Monday &nbsp;·&nbsp; Week 2</div><div class="ps-hd-date">April 14, 2026</div></div></div><div class="ps-red-rule"></div></div>
+  <div class="ps-hero"><div class="ps-hero-kicker">1 Mistake &nbsp;·&nbsp; 1 Solution</div><div class="ps-hero-title">You Are Not Busy. You Are Simply <em>Saying Yes</em> to Everyone Else's Emergency.</div></div>
+  <div class="ps-body">
+    <p class="ps-p">Here is what most business owners do not realise: every time you say <strong>yes</strong> to an unplanned request, you are saying <strong>no</strong> to something that matters to you. That WhatsApp reply. The colleague who walks in. The client who calls "just quickly." Each one costs you your momentum.</p>
+    <div class="ps-sh"><span></span>The Mistake</div>
+    <p class="ps-p">You have never clearly defined what you will say <strong>no</strong> to. Without that boundary, your entire schedule is open for negotiation — and the loudest person always wins.</p>
+    <div class="ps-quote"><div class="ps-quote-text">"If I don't say no, I am giving licence to others to do or get done whatever she or he wants to get done."</div><div class="ps-quote-attr">— <strong>Manan Vasa</strong></div></div>
+    <div class="ps-sh"><span></span>The Solution</div>
+    <p class="ps-p">This week, define your <strong>three protected hours</strong> — the time each day dedicated entirely to your highest-value work. No meetings. No WhatsApp. No walk-ins. Non-negotiable.</p>
+    <ul class="ps-steps">
+      <li><div class="ps-step-n">1</div><div>Decide which 3 hours of your day will be your "power hours."</div></li>
+      <li><div class="ps-step-n">2</div><div>Block them in your calendar every day this week.</div></li>
+      <li><div class="ps-step-n">3</div><div>Tell one person — a team member or partner — that you are unavailable during those hours.</div></li>
+      <li><div class="ps-step-n">4</div><div>At end of week, measure how much you produced in those hours vs. the rest of the day.</div></li>
+    </ul>
+    <div class="ps-callout"><p>💡 Saying no to small things is how you say a great, resounding <strong>YES</strong> to what actually matters.</p></div>
+  </div>
+  <div class="ps-cta"><div class="ps-cta-pre">Protect your time. Protect your growth.</div><div class="ps-cta-heading">Join the Free Workshop — Limited Seats</div><a class="ps-cta-btn" href="https://productivityshastra.com/">Register Now →</a></div>
+  <div class="ps-ft"><div class="ps-ft-rule"></div><p class="ps-ft-p">© Productivity Shastra &nbsp;·&nbsp; <a href="https://productivityshastra.com/">productivityshastra.com</a> &nbsp;·&nbsp; <a href="#">Unsubscribe</a></p></div>
+</div>
+</div>
+
+<!-- W2 TUE -->
+<div class="email-block" id="w2tue">
+<div class="copy-row"><button class="copy-btn" onclick="copyEmail('w2tue',this)">⧉ &nbsp;Copy HTML for Brevo</button></div>
+<div class="ps-wrap">
+  <div class="ps-hd"><div class="ps-hd-top"><div class="ps-hd-brand"><div class="ps-hd-name">Productivity Shastra</div><div class="ps-hd-tagline">No Gyaan &nbsp;·&nbsp; Only Gain</div></div><div class="ps-hd-meta"><div class="ps-hd-day">Tuesday &nbsp;·&nbsp; Week 2</div><div class="ps-hd-date">April 15, 2026</div></div></div><div class="ps-red-rule"></div></div>
+  <div class="ps-hero"><div class="ps-hero-kicker">Participant Story</div><div class="ps-hero-title">He Ran His Business Like a <em>Raja ka Darbar.</em> Here Is What We Changed.</div></div>
+  <div class="ps-body">
+    <div class="ps-story"><div class="ps-story-tag">Real Story &nbsp;·&nbsp; Name Changed for Privacy</div><div class="ps-story-sub">Area: Operations &amp; Firefighting</div></div>
+    <p class="ps-p">Rahul's office door was always open. Team members arrived every 20 minutes for approvals. Clients called him directly for every minor issue. His team joked that his office was a <em>darbar</em> — the king's court, perpetually open to all complaints.</p>
+    <p class="ps-p">He believed this made him a good leader. It made him a bottleneck.</p>
+    <div class="ps-sh"><span></span>What We Found</div>
+    <p class="ps-p">Rahul had no structure for firefighting. Every problem — large or small — came directly to him. This felt productive. It was not. It was ego satisfaction dressed up as leadership.</p>
+    <div class="ps-quote"><div class="ps-quote-text">"Fire fighting is fine — but 5 hours a week is sufficient. Everything beyond that is a habit, not a necessity."</div><div class="ps-quote-attr">— <strong>Manan Vasa</strong></div></div>
+    <div class="ps-sh"><span></span>What We Did</div>
+    <p class="ps-p">We gave Rahul a strict rule: <strong>5 firefighting hours per week</strong>, scheduled in advance. His team was trained to resolve all routine problems independently. Only genuine escalations could reach him — and they had to arrive with a proposed solution.</p>
+    <div class="ps-sh"><span></span>The Result</div>
+    <p class="ps-p">Within 8 weeks, Rahul reclaimed 15+ hours per week. He redirected those hours to 3 new sales calls per day. Revenue moved. His team grew stronger. His stress fell significantly.</p>
+    <div class="ps-callout"><p>🎯 <strong>Today:</strong> How many hours last week did you spend on fires that someone else could have — and should have — handled?</p></div>
+  </div>
+  <div class="ps-cta"><div class="ps-cta-pre">Stop firefighting. Start leading.</div><div class="ps-cta-heading">Join the Free Productivity Shastra Workshop</div><a class="ps-cta-btn" href="https://productivityshastra.com/">Register Free →</a></div>
+  <div class="ps-ft"><div class="ps-ft-rule"></div><p class="ps-ft-p">© Productivity Shastra &nbsp;·&nbsp; <a href="https://productivityshastra.com/">productivityshastra.com</a> &nbsp;·&nbsp; <a href="#">Unsubscribe</a></p></div>
+</div>
+</div>
+
+<!-- W2 WED -->
+<div class="email-block" id="w2wed">
+<div class="copy-row"><button class="copy-btn" onclick="copyEmail('w2wed',this)">⧉ &nbsp;Copy HTML for Brevo</button></div>
+<div class="ps-wrap">
+  <div class="ps-hd"><div class="ps-hd-top"><div class="ps-hd-brand"><div class="ps-hd-name">Productivity Shastra</div><div class="ps-hd-tagline">No Gyaan &nbsp;·&nbsp; Only Gain</div></div><div class="ps-hd-meta"><div class="ps-hd-day">Wednesday &nbsp;·&nbsp; Week 2</div><div class="ps-hd-date">April 16, 2026</div></div></div><div class="ps-red-rule"></div></div>
+  <div class="ps-hero"><div class="ps-hero-kicker">Concept &nbsp;·&nbsp; With Proof</div><div class="ps-hero-title">The Most Powerful Word in a Business Owner's Vocabulary <em>Has Two Letters.</em></div></div>
+  <div class="ps-body">
+    <p class="ps-p">That word is <strong>"No."</strong> And it is the one most business owners are terrified of.</p>
+    <p class="ps-p">They say yes to wrong meetings, wrong clients, wrong commitments — and spend the end of each month wondering why there is never time for what actually matters.</p>
+    <div class="ps-sh"><span></span>Why This Happens</div>
+    <p class="ps-p">You have unconsciously equated saying no with being unhelpful, rude, or risk-averse. But every yes is a trade — you are exchanging your most finite resource for something else. The question is: <strong>is it a fair trade?</strong></p>
+    <div class="ps-quote"><div class="ps-quote-text">"If I'm giving my time and energy to someone, what value or return will I receive in exchange?"</div><div class="ps-quote-attr">— <strong>Manan Vasa</strong></div></div>
+    <div class="ps-sh"><span></span>The Rule: No Agenda, No Meeting</div>
+    <p class="ps-p">Before any meeting — internal or external — three questions must be answered in advance:</p>
+    <ul class="ps-steps">
+      <li><div class="ps-step-n">1</div><div>What is the specific purpose of this meeting?</div></li>
+      <li><div class="ps-step-n">2</div><div>What decision needs to be made — or what action confirmed?</div></li>
+      <li><div class="ps-step-n">3</div><div>What is the expected outcome within 30 minutes?</div></li>
+    </ul>
+    <p class="ps-p">If no one can answer those questions — the meeting should not happen. That is not rudeness. That is profound <strong>respect for everyone's time.</strong></p>
+    <div class="ps-callout"><p>🔬 <strong>Proof:</strong> Participants who apply the "No Agenda, No Meeting" rule reduce meeting time by 40% in month one — without damaging a single professional relationship.</p></div>
+  </div>
+  <div class="ps-cta"><div class="ps-cta-pre">More frameworks. Free. In 3.5 hours.</div><div class="ps-cta-heading">Claim Your Seat at the Workshop</div><a class="ps-cta-btn" href="https://productivityshastra.com/">Register Now →</a></div>
+  <div class="ps-ft"><div class="ps-ft-rule"></div><p class="ps-ft-p">© Productivity Shastra &nbsp;·&nbsp; <a href="https://productivityshastra.com/">productivityshastra.com</a> &nbsp;·&nbsp; <a href="#">Unsubscribe</a></p></div>
+</div>
+</div>
+
+<!-- W2 THU -->
+<div class="email-block" id="w2thu">
+<div class="copy-row"><button class="copy-btn" onclick="copyEmail('w2thu',this)">⧉ &nbsp;Copy HTML for Brevo</button></div>
+<div class="ps-wrap">
+  <div class="ps-hd"><div class="ps-hd-top"><div class="ps-hd-brand"><div class="ps-hd-name">Productivity Shastra</div><div class="ps-hd-tagline">No Gyaan &nbsp;·&nbsp; Only Gain</div></div><div class="ps-hd-meta"><div class="ps-hd-day">Thursday &nbsp;·&nbsp; Week 2</div><div class="ps-hd-date">April 17, 2026</div></div></div><div class="ps-red-rule"></div></div>
+  <div class="ps-hero"><div class="ps-hero-kicker">Quiz &nbsp;·&nbsp; Self Assessment</div><div class="ps-hero-title">Are You a <em>Great Planner</em> — or a Great Doer? Honest Answer Only.</div></div>
+  <div class="ps-body">
+    <p class="ps-p">Manan often notes that human beings are <strong>very good at planning and very poor at doing.</strong> Today's quiz helps you find out precisely which side you currently lean towards.</p>
+    <div class="ps-quiz-wrap">
+      <div class="ps-q-label">Question 01</div>
+      <div class="ps-quiz"><div class="q">How often do you complete tasks exactly as planned — on time, with the expected result?</div><div class="ps-opt"><div class="ps-opt-letter">A</div><div>Almost always — my execution matches my plan.</div></div><div class="ps-opt"><div class="ps-opt-letter">B</div><div>Often — but life redirects me sometimes.</div></div><div class="ps-opt"><div class="ps-opt-letter">C</div><div>Rarely — circumstances always change things.</div></div><div class="ps-opt"><div class="ps-opt-letter">D</div><div>I make excellent plans and rarely execute them.</div></div></div>
+      <div class="ps-q-label">Question 02</div>
+      <div class="ps-quiz"><div class="q">When you miss a commitment, what do you typically do?</div><div class="ps-opt"><div class="ps-opt-letter">A</div><div>Own it immediately, analyse why, and adjust the system.</div></div><div class="ps-opt"><div class="ps-opt-letter">B</div><div>Feel bad, then move on without changing anything.</div></div><div class="ps-opt"><div class="ps-opt-letter">C</div><div>Have a perfectly reasonable explanation ready.</div></div><div class="ps-opt"><div class="ps-opt-letter">D</div><div>I don't usually notice I missed it.</div></div></div>
+      <div class="ps-q-label">Question 03</div>
+      <div class="ps-quiz"><div class="q">What is the relationship between your intentions and your actions right now?</div><div class="ps-opt"><div class="ps-opt-letter">A</div><div>My actions consistently match my stated intentions.</div></div><div class="ps-opt"><div class="ps-opt-letter">B</div><div>There is a gap, and I am actively working on closing it.</div></div><div class="ps-opt"><div class="ps-opt-letter">C</div><div>I intend a great deal and do considerably less.</div></div><div class="ps-opt"><div class="ps-opt-letter">D</div><div>My intentions are grand. My actions are small.</div></div></div>
+    </div>
+    <div class="ps-quote"><div class="ps-quote-text">"Aapke irade se kuch hota nahi hai. Aapke action se kuch hoga." <br><span style="font-size:15px;">(Your intention changes nothing. Your action changes everything.)</span></div><div class="ps-quote-attr">— <strong>Manan Vasa</strong></div></div>
+    <div class="ps-callout"><p>📩 Reply with your letter combination (e.g. "A, C, B") — we will send you a personal note on where to focus first.</p></div>
+  </div>
+  <div class="ps-cta"><div class="ps-cta-pre">Bridge the gap between knowing and doing.</div><div class="ps-cta-heading">The Workshop That Makes You a Doer</div><a class="ps-cta-btn" href="https://productivityshastra.com/">Register Free →</a></div>
+  <div class="ps-ft"><div class="ps-ft-rule"></div><p class="ps-ft-p">© Productivity Shastra &nbsp;·&nbsp; <a href="https://productivityshastra.com/">productivityshastra.com</a> &nbsp;·&nbsp; <a href="#">Unsubscribe</a></p></div>
+</div>
+</div>
+
+<!-- W2 FRI -->
+<div class="email-block" id="w2fri">
+<div class="copy-row"><button class="copy-btn" onclick="copyEmail('w2fri',this)">⧉ &nbsp;Copy HTML for Brevo</button></div>
+<div class="ps-wrap">
+  <div class="ps-hd"><div class="ps-hd-top"><div class="ps-hd-brand"><div class="ps-hd-name">Productivity Shastra</div><div class="ps-hd-tagline">No Gyaan &nbsp;·&nbsp; Only Gain</div></div><div class="ps-hd-meta"><div class="ps-hd-day">Friday &nbsp;·&nbsp; Week 2</div><div class="ps-hd-date">April 18, 2026</div></div></div><div class="ps-red-rule"></div></div>
+  <div class="ps-hero"><div class="ps-hero-kicker">World &nbsp;·&nbsp; Our Take</div><div class="ps-hero-title">The World Calls It <em>"Hustle Culture."</em> We Have a Different Name for It.</div></div>
+  <div class="ps-body">
+    <p class="ps-p">In the past decade, hustle culture became a global movement. Rise at 4am. Work weekends. Sleep less, do more. It spawned books, podcasts, and an entire influencer economy built on exhaustion.</p>
+    <p class="ps-p">Now the research is arriving. Burnout among entrepreneurs has reached record highs. The most celebrated hustle icons are quietly admitting they wish they had built differently.</p>
+    <div class="ps-sh"><span></span>Our Take</div>
+    <p class="ps-p">Survival and growth <strong>cannot coexist.</strong> When you are in pure survival mode — working every hour just to prevent things from falling apart — you have no bandwidth to build toward where you are going.</p>
+    <div class="ps-quote"><div class="ps-quote-text">"Survival and growth are enemies to each other."</div><div class="ps-quote-attr">— <strong>Manan Vasa</strong></div></div>
+    <div class="ps-sh"><span></span>What Can Be Done</div>
+    <ul class="ps-steps">
+      <li><div class="ps-step-n">1</div><div>Define which activities in your week are <strong>survival</strong> (keeping things running) versus <strong>growth</strong> (building the future).</div></li>
+      <li><div class="ps-step-n">2</div><div>If your week is 90% survival and 10% growth — that ratio is your most urgent problem.</div></li>
+      <li><div class="ps-step-n">3</div><div>Systematically delegate or eliminate survival tasks to create genuine space for growth.</div></li>
+    </ul>
+    <div class="ps-callout"><p>🌍 The world will keep glorifying the grind. Our work is to ensure you are <strong>growing</strong> — not merely surviving with greater intensity.</p></div>
+  </div>
+  <div class="ps-cta"><div class="ps-cta-pre">Stop surviving. Start building.</div><div class="ps-cta-heading">Join the Free Productivity Shastra Workshop</div><a class="ps-cta-btn" href="https://productivityshastra.com/">Register Free →</a></div>
+  <div class="ps-ft"><div class="ps-ft-rule"></div><p class="ps-ft-p">© Productivity Shastra &nbsp;·&nbsp; <a href="https://productivityshastra.com/">productivityshastra.com</a> &nbsp;·&nbsp; <a href="#">Unsubscribe</a></p></div>
+</div>
+</div>
+
+<!-- W2 SAT -->
+<div class="email-block" id="w2sat">
+<div class="copy-row"><button class="copy-btn" onclick="copyEmail('w2sat',this)">⧉ &nbsp;Copy HTML for Brevo</button></div>
+<div class="ps-wrap">
+  <div class="ps-hd"><div class="ps-hd-top"><div class="ps-hd-brand"><div class="ps-hd-name">Productivity Shastra</div><div class="ps-hd-tagline">No Gyaan &nbsp;·&nbsp; Only Gain</div></div><div class="ps-hd-meta"><div class="ps-hd-day">Saturday &nbsp;·&nbsp; Week 2</div><div class="ps-hd-date">April 19, 2026</div></div></div><div class="ps-red-rule"></div></div>
+  <div class="ps-hero"><div class="ps-hero-kicker">Saturday Reflection</div><div class="ps-hero-title">Sales, Risk, and the <em>Real Reason</em> You Are Playing It Safe.</div></div>
+  <div class="ps-body">
+    <p class="ps-p">Chai. Quiet. No urgency. These questions deserve your full attention.</p>
+    <div class="ps-tq">"If sales is the Gangotri — the very source — of my business, how much of this week did I actually spend at the source?"</div>
+    <div class="ps-tq">"My ability to take risk is directly correlated to how much I sell. What risk have I been avoiding — and is it simply because I am not selling enough?"</div>
+    <div class="ps-tq">"Am I scared to hire, invest, or expand — because there is no predictable cash inflow? What would genuinely change if I sold more consistently?"</div>
+    <div class="ps-tq">"If I had to commit to 3 hours of selling every day — what would I sell, and to whom, starting Monday?"</div>
+    <div class="ps-quote"><div class="ps-quote-text">"Sales is the genesis, origin, Gangotri, starting point of everything in your business. If you don't know how to sell — hire someone who will."</div><div class="ps-quote-attr">— <strong>Manan Vasa</strong></div></div>
+    <div class="ps-callout"><p>✍️ Write down your honest answer to question 2. Then ask: what is the first action I will take on Monday because of that answer?</p></div>
+    <p class="ps-closing">Week 2 complete. See you Monday.</p>
+  </div>
+  <div class="ps-cta"><div class="ps-cta-pre">Make next week your most intentional yet.</div><div class="ps-cta-heading">Join the Workshop. Walk the Talk.</div><a class="ps-cta-btn" href="https://productivityshastra.com/">Register Free →</a></div>
+  <div class="ps-ft"><div class="ps-ft-rule"></div><p class="ps-ft-p">© Productivity Shastra &nbsp;·&nbsp; <a href="https://productivityshastra.com/">productivityshastra.com</a> &nbsp;·&nbsp; <a href="#">Unsubscribe</a></p></div>
+</div>
+</div>
+
+<!-- ██████████████ WEEK 3 ██████████████ -->
+
+<!-- W3 MON -->
+<div class="email-block" id="w3mon">
+<div class="copy-row"><button class="copy-btn" onclick="copyEmail('w3mon',this)">⧉ &nbsp;Copy HTML for Brevo</button></div>
+<div class="ps-wrap">
+  <div class="ps-hd"><div class="ps-hd-top"><div class="ps-hd-brand"><div class="ps-hd-name">Productivity Shastra</div><div class="ps-hd-tagline">No Gyaan &nbsp;·&nbsp; Only Gain</div></div><div class="ps-hd-meta"><div class="ps-hd-day">Monday &nbsp;·&nbsp; Week 3</div><div class="ps-hd-date">April 21, 2026</div></div></div><div class="ps-red-rule"></div></div>
+  <div class="ps-hero"><div class="ps-hero-kicker">1 Mistake &nbsp;·&nbsp; 1 Solution</div><div class="ps-hero-title">Why Working Hard Has Never Been — and Will Never Be — <em>Enough.</em></div></div>
+  <div class="ps-body">
+    <p class="ps-p">You work hard. Everyone who knows you knows it. First in, last out. Weekends bleed into weekdays. And still — the results are not matching the effort. This is one of the most painful places a business owner can occupy. And it is caused by one precise mistake.</p>
+    <div class="ps-sh"><span></span>The Mistake</div>
+    <p class="ps-p">You are measuring your days by <strong>effort</strong> instead of <strong>results.</strong> "I worked twelve hours today" feels productive. But if those twelve hours did not move a single key metric — it was a twelve-hour, very dedicated distraction.</p>
+    <div class="ps-quote"><div class="ps-quote-text">"You don't get paid for effort. You get paid for bringing in sales."</div><div class="ps-quote-attr">— <strong>Manan Vasa</strong></div></div>
+    <div class="ps-sh"><span></span>The Solution: Results-First Planning</div>
+    <p class="ps-p">At the start of each day, write your 3 intended results — <strong>in past tense.</strong> Not tasks. Not activities. Results that have already happened.</p>
+    <p class="ps-p"><em>Instead of:</em> "Call clients" → <em>Write:</em> "Two meetings were confirmed with warm leads."<br><em>Instead of:</em> "Work on proposal" → <em>Write:</em> "The proposal was sent, acknowledged, and followed up."</p>
+    <ul class="ps-steps">
+      <li><div class="ps-step-n">1</div><div>Write 3 results in past tense every morning before starting work.</div></li>
+      <li><div class="ps-step-n">2</div><div>At end of day, audit: did they happen? Yes or no — no in-between.</div></li>
+      <li><div class="ps-step-n">3</div><div>If not — understand why precisely. That insight is more valuable than the work itself.</div></li>
+    </ul>
+    <div class="ps-callout"><p>💡 When you write results in past tense, your brain starts asking: <em>how did I make this happen?</em> That question alone unlocks creative, focused action that intention never could.</p></div>
+  </div>
+  <div class="ps-cta"><div class="ps-cta-pre">Learn to measure what actually matters.</div><div class="ps-cta-heading">Join the Free Workshop This Week</div><a class="ps-cta-btn" href="https://productivityshastra.com/">Register Now →</a></div>
+  <div class="ps-ft"><div class="ps-ft-rule"></div><p class="ps-ft-p">© Productivity Shastra &nbsp;·&nbsp; <a href="https://productivityshastra.com/">productivityshastra.com</a> &nbsp;·&nbsp; <a href="#">Unsubscribe</a></p></div>
+</div>
+</div>
+
+<!-- W3 TUE -->
+<div class="email-block" id="w3tue">
+<div class="copy-row"><button class="copy-btn" onclick="copyEmail('w3tue',this)">⧉ &nbsp;Copy HTML for Brevo</button></div>
+<div class="ps-wrap">
+  <div class="ps-hd"><div class="ps-hd-top"><div class="ps-hd-brand"><div class="ps-hd-name">Productivity Shastra</div><div class="ps-hd-tagline">No Gyaan &nbsp;·&nbsp; Only Gain</div></div><div class="ps-hd-meta"><div class="ps-hd-day">Tuesday &nbsp;·&nbsp; Week 3</div><div class="ps-hd-date">April 22, 2026</div></div></div><div class="ps-red-rule"></div></div>
+  <div class="ps-hero"><div class="ps-hero-kicker">Participant Story</div><div class="ps-hero-title">She Was Afraid to Ask for the Sale. <em>Then She Changed One Thing.</em></div></div>
+  <div class="ps-body">
+    <div class="ps-story"><div class="ps-story-tag">Real Story &nbsp;·&nbsp; Name Changed for Privacy</div><div class="ps-story-sub">Area: Sales &amp; Self-Confidence</div></div>
+    <p class="ps-p">Priya runs her own CA practice. The skills were unquestionable. Clients respected her deeply. But she could not bring herself to ask for the sale. Meetings ended with <em>"I'll think about it"</em> — and she would never follow up because she <em>"didn't want to seem desperate."</em></p>
+    <div class="ps-sh"><span></span>The Real Problem</div>
+    <p class="ps-p">Priya had confused <strong>self-respect with self-sabotage.</strong> She believed asking for business was beneath a professional of her calibre. What she had not realised: her silence was costing prospective clients a professional who could genuinely change their financial life.</p>
+    <div class="ps-quote"><div class="ps-quote-text">"What is your bloody problem with being desperate? Would you work with a desperate CA who fights for your business — or someone who never even tells you what they do or why they charge so much?"</div><div class="ps-quote-attr">— <strong>Manan Vasa</strong></div></div>
+    <div class="ps-sh"><span></span>What We Did</div>
+    <p class="ps-p">One reframe: <em>selling is not begging — it is an act of service.</em> If you believe in what you offer, asking for the sale is care, not desperation. We gave Priya a precise script to close every conversation with a clear, confident ask.</p>
+    <div class="ps-sh"><span></span>The Result</div>
+    <p class="ps-p">Within 10 weeks, Priya converted 3 "I'll think about it" prospects into paying retainers. She changed nothing about her service. She changed everything about her relationship with asking.</p>
+    <div class="ps-callout"><p>🎯 <strong>Today:</strong> Is there someone you have been hesitant to follow up with? Do it before noon. The worst they say is no — and you already have that.</p></div>
+  </div>
+  <div class="ps-cta"><div class="ps-cta-pre">Build the selling identity you deserve.</div><div class="ps-cta-heading">Join the Free Workshop — No Cost, Real Results</div><a class="ps-cta-btn" href="https://productivityshastra.com/">Register Free →</a></div>
+  <div class="ps-ft"><div class="ps-ft-rule"></div><p class="ps-ft-p">© Productivity Shastra &nbsp;·&nbsp; <a href="https://productivityshastra.com/">productivityshastra.com</a> &nbsp;·&nbsp; <a href="#">Unsubscribe</a></p></div>
+</div>
+</div>
+
+<!-- W3 WED -->
+<div class="email-block" id="w3wed">
+<div class="copy-row"><button class="copy-btn" onclick="copyEmail('w3wed',this)">⧉ &nbsp;Copy HTML for Brevo</button></div>
+<div class="ps-wrap">
+  <div class="ps-hd"><div class="ps-hd-top"><div class="ps-hd-brand"><div class="ps-hd-name">Productivity Shastra</div><div class="ps-hd-tagline">No Gyaan &nbsp;·&nbsp; Only Gain</div></div><div class="ps-hd-meta"><div class="ps-hd-day">Wednesday &nbsp;·&nbsp; Week 3</div><div class="ps-hd-date">April 23, 2026</div></div></div><div class="ps-red-rule"></div></div>
+  <div class="ps-hero"><div class="ps-hero-kicker">Concept &nbsp;·&nbsp; With Proof</div><div class="ps-hero-title">If You Did Not Schedule It, <em>You Are Lying</em> to Yourself. Here Is the Proof.</div></div>
+  <div class="ps-body">
+    <p class="ps-p">Think of a goal you have had for more than six months that remains incomplete. Something you <em>genuinely</em> want. Now ask: <strong>when was the last time it appeared in your calendar?</strong></p>
+    <p class="ps-p">If the answer is "never" — you have your answer about how committed you actually are.</p>
+    <div class="ps-sh"><span></span>Scheduling = Commitment</div>
+    <p class="ps-p">A commitment without a calendar slot is a wish. And wishes do not move businesses forward — scheduled, time-bounded action does. Exclusively.</p>
+    <div class="ps-quote"><div class="ps-quote-text">"If I don't schedule it, it simply means I am lying. I have no commitment to doing it."</div><div class="ps-quote-attr">— <strong>Manan Vasa</strong></div></div>
+    <div class="ps-sh"><span></span>The Non-Negotiable Rules</div>
+    <ul class="ps-steps">
+      <li><div class="ps-step-n">1</div><div>If you are <strong>committed</strong> to something — schedule it with a specific time and outcome.</div></li>
+      <li><div class="ps-step-n">2</div><div>If you <strong>want</strong> to do something — schedule it or accept you will not do it.</div></li>
+      <li><div class="ps-step-n">3</div><div>If you are <strong>accountable</strong> for something — schedule it before the day it is due.</div></li>
+      <li><div class="ps-step-n">4</div><div>If it is not on your calendar — it does not exist. Not "probably." Not "I will fit it in." It does not exist.</div></li>
+    </ul>
+    <div class="ps-callout"><p>🔬 <strong>The proof:</strong> Participants who schedule their top 3 weekly actions complete them at 78% higher rates than those who operate from to-do lists. The calendar is not a planning tool — it is a commitment device.</p></div>
+  </div>
+  <div class="ps-cta"><div class="ps-cta-pre">Use your calendar as the power tool it is.</div><div class="ps-cta-heading">The Workshop That Turns Plans Into Results</div><a class="ps-cta-btn" href="https://productivityshastra.com/">Claim Your Seat →</a></div>
+  <div class="ps-ft"><div class="ps-ft-rule"></div><p class="ps-ft-p">© Productivity Shastra &nbsp;·&nbsp; <a href="https://productivityshastra.com/">productivityshastra.com</a> &nbsp;·&nbsp; <a href="#">Unsubscribe</a></p></div>
+</div>
+</div>
+
+<!-- W3 THU -->
+<div class="email-block" id="w3thu">
+<div class="copy-row"><button class="copy-btn" onclick="copyEmail('w3thu',this)">⧉ &nbsp;Copy HTML for Brevo</button></div>
+<div class="ps-wrap">
+  <div class="ps-hd"><div class="ps-hd-top"><div class="ps-hd-brand"><div class="ps-hd-name">Productivity Shastra</div><div class="ps-hd-tagline">No Gyaan &nbsp;·&nbsp; Only Gain</div></div><div class="ps-hd-meta"><div class="ps-hd-day">Thursday &nbsp;·&nbsp; Week 3</div><div class="ps-hd-date">April 24, 2026</div></div></div><div class="ps-red-rule"></div></div>
+  <div class="ps-hero"><div class="ps-hero-kicker">Quiz &nbsp;·&nbsp; Selling Mindset</div><div class="ps-hero-title">What Is <em>Your Selling Attitude</em> — Really? Three Questions to Find Out.</div></div>
+  <div class="ps-body">
+    <p class="ps-p">Manan says: <em>"If you don't have the attitude to sell, why are you going to the meeting at all?"</em> Today — with complete honesty — let's find out where you stand.</p>
+    <div class="ps-quiz-wrap">
+      <div class="ps-q-label">Question 01</div>
+      <div class="ps-quiz"><div class="q">Before a sales meeting, what is your internal state?</div><div class="ps-opt"><div class="ps-opt-letter">A</div><div>Confident — I walk in expecting them to buy.</div></div><div class="ps-opt"><div class="ps-opt-letter">B</div><div>Hopeful — I'll see how it flows.</div></div><div class="ps-opt"><div class="ps-opt-letter">C</div><div>Anxious — I hope I don't say something wrong.</div></div><div class="ps-opt"><div class="ps-opt-letter">D</div><div>Reluctant — I just want to get through it.</div></div></div>
+      <div class="ps-q-label">Question 02</div>
+      <div class="ps-quiz"><div class="q">How do you view customers who have not yet bought from you?</div><div class="ps-opt"><div class="ps-opt-letter">A</div><div>They are going to buy — it is only a matter of when and how.</div></div><div class="ps-opt"><div class="ps-opt-letter">B</div><div>They might buy if the timing aligns.</div></div><div class="ps-opt"><div class="ps-opt-letter">C</div><div>Most probably won't — it's not worth pushing.</div></div><div class="ps-opt"><div class="ps-opt-letter">D</div><div>I don't think about future customers in any structured way.</div></div></div>
+      <div class="ps-q-label">Question 03</div>
+      <div class="ps-quiz"><div class="q">When a customer says "not now," what do you do?</div><div class="ps-opt"><div class="ps-opt-letter">A</div><div>Schedule a specific follow-up date with them on the spot.</div></div><div class="ps-opt"><div class="ps-opt-letter">B</div><div>Note it mentally and follow up in a few weeks.</div></div><div class="ps-opt"><div class="ps-opt-letter">C</div><div>Move on — if they want it, they'll reach out.</div></div><div class="ps-opt"><div class="ps-opt-letter">D</div><div>Feel relieved, and do not follow up at all.</div></div></div>
+    </div>
+    <div class="ps-quote"><div class="ps-quote-text">"There are only two types of customers in the world: those who have bought from me — and those who are going to buy from me."</div><div class="ps-quote-attr">— <strong>Manan Vasa</strong></div></div>
+    <div class="ps-callout"><p>📩 If you answered C or D to any question — your selling attitude needs a calibration, not a lecture. Reply to this email and we will help you with exactly that.</p></div>
+  </div>
+  <div class="ps-cta"><div class="ps-cta-pre">Build an unshakeable selling identity.</div><div class="ps-cta-heading">Join the Free Productivity Shastra Workshop</div><a class="ps-cta-btn" href="https://productivityshastra.com/">Register Free →</a></div>
+  <div class="ps-ft"><div class="ps-ft-rule"></div><p class="ps-ft-p">© Productivity Shastra &nbsp;·&nbsp; <a href="https://productivityshastra.com/">productivityshastra.com</a> &nbsp;·&nbsp; <a href="#">Unsubscribe</a></p></div>
+</div>
+</div>
+
+<!-- W3 FRI -->
+<div class="email-block" id="w3fri">
+<div class="copy-row"><button class="copy-btn" onclick="copyEmail('w3fri',this)">⧉ &nbsp;Copy HTML for Brevo</button></div>
+<div class="ps-wrap">
+  <div class="ps-hd"><div class="ps-hd-top"><div class="ps-hd-brand"><div class="ps-hd-name">Productivity Shastra</div><div class="ps-hd-tagline">No Gyaan &nbsp;·&nbsp; Only Gain</div></div><div class="ps-hd-meta"><div class="ps-hd-day">Friday &nbsp;·&nbsp; Week 3</div><div class="ps-hd-date">April 25, 2026</div></div></div><div class="ps-red-rule"></div></div>
+  <div class="ps-hero"><div class="ps-hero-kicker">World &nbsp;·&nbsp; Our Take</div><div class="ps-hero-title">AI Is Saving Professionals 3 Hours a Day. <em>Almost Nobody</em> Is Using Those Hours Well.</div></div>
+  <div class="ps-body">
+    <p class="ps-p">Every major productivity report this year confirms it: AI tools are saving knowledge workers between 2 and 4 hours daily. Yet workplace satisfaction, deep focus time, and meaningful output have not improved proportionally.</p>
+    <p class="ps-p">People are recovering time — and immediately refilling it with more meetings, more distraction, more noise. The capacity is created. The direction is absent.</p>
+    <div class="ps-sh"><span></span>Our Take</div>
+    <p class="ps-p">Technology creates capacity. <strong>Purpose determines what you do with that capacity.</strong> If you do not know what your most important work is, more available time will not help — it will simply give you more room to be unfocused at greater speed.</p>
+    <div class="ps-quote"><div class="ps-quote-text">"Acting without purpose makes you an animal or a tree."</div><div class="ps-quote-attr">— <strong>Manan Vasa</strong></div></div>
+    <div class="ps-sh"><span></span>What Can Be Done</div>
+    <ul class="ps-steps">
+      <li><div class="ps-step-n">1</div><div>Define your <strong>3 highest revenue-producing activities</strong> — the work that directly drives business growth.</div></li>
+      <li><div class="ps-step-n">2</div><div>Use every available tool to clear everything else from your day. Ruthlessly.</div></li>
+      <li><div class="ps-step-n">3</div><div>Measure your week by hours spent on those 3 activities — not by how full or productive it felt.</div></li>
+    </ul>
+    <div class="ps-callout"><p>🌍 AI is the great equaliser — but only for those who already know where they are going. Define the direction first. Then let the tools amplify it.</p></div>
+  </div>
+  <div class="ps-cta"><div class="ps-cta-pre">Purpose before tools. Always.</div><div class="ps-cta-heading">Learn to Direct Your Time With Precision</div><a class="ps-cta-btn" href="https://productivityshastra.com/">Register Free →</a></div>
+  <div class="ps-ft"><div class="ps-ft-rule"></div><p class="ps-ft-p">© Productivity Shastra &nbsp;·&nbsp; <a href="https://productivityshastra.com/">productivityshastra.com</a> &nbsp;·&nbsp; <a href="#">Unsubscribe</a></p></div>
+</div>
+</div>
+
+<!-- W3 SAT -->
+<div class="email-block" id="w3sat">
+<div class="copy-row"><button class="copy-btn" onclick="copyEmail('w3sat',this)">⧉ &nbsp;Copy HTML for Brevo</button></div>
+<div class="ps-wrap">
+  <div class="ps-hd"><div class="ps-hd-top"><div class="ps-hd-brand"><div class="ps-hd-name">Productivity Shastra</div><div class="ps-hd-tagline">No Gyaan &nbsp;·&nbsp; Only Gain</div></div><div class="ps-hd-meta"><div class="ps-hd-day">Saturday &nbsp;·&nbsp; Week 3</div><div class="ps-hd-date">April 26, 2026</div></div></div><div class="ps-red-rule"></div></div>
+  <div class="ps-hero"><div class="ps-hero-kicker">Saturday Reflection</div><div class="ps-hero-title">Are You Growing — or Just <em>Surviving Beautifully?</em></div></div>
+  <div class="ps-body">
+    <p class="ps-p">Three weeks in. These questions have more depth than they appear. Sit with them without rushing to the comfortable answer.</p>
+    <div class="ps-tq">"Survival and growth cannot coexist. Right now — which one am I actually in? And am I honest enough with myself to name it clearly?"</div>
+    <div class="ps-tq">"If my numbers are not growing, my energy is off. If my energy is off, my purpose is unclear. What, precisely, is my purpose for this business — today, not in theory?"</div>
+    <div class="ps-tq">"The degree to which I can get my work done through others is the degree to which my power grows. Whose work am I still doing that someone else should be accountable for?"</div>
+    <div class="ps-tq">"What is one thing I have been 'willing to do' — but have never scheduled — and therefore have never done?"</div>
+    <div class="ps-quote"><div class="ps-quote-text">"Life does not reward you for your efforts. Life rewards you for your experiments."</div><div class="ps-quote-attr">— <strong>Manan Vasa</strong></div></div>
+    <div class="ps-callout"><p>✍️ Write down one experiment you will run this coming week. Something genuinely new. Commit it to your calendar — today, before you close this email.</p></div>
+    <p class="ps-closing">Three weeks complete. One to go. See you Monday.</p>
+  </div>
+  <div class="ps-cta"><div class="ps-cta-pre">From surviving to scaling.</div><div class="ps-cta-heading">The Workshop That Changes the Ratio</div><a class="ps-cta-btn" href="https://productivityshastra.com/">Join Us →</a></div>
+  <div class="ps-ft"><div class="ps-ft-rule"></div><p class="ps-ft-p">© Productivity Shastra &nbsp;·&nbsp; <a href="https://productivityshastra.com/">productivityshastra.com</a> &nbsp;·&nbsp; <a href="#">Unsubscribe</a></p></div>
+</div>
+</div>
+
+<!-- ██████████████ WEEK 4 ██████████████ -->
+
+<!-- W4 MON -->
+<div class="email-block" id="w4mon">
+<div class="copy-row"><button class="copy-btn" onclick="copyEmail('w4mon',this)">⧉ &nbsp;Copy HTML for Brevo</button></div>
+<div class="ps-wrap">
+  <div class="ps-hd"><div class="ps-hd-top"><div class="ps-hd-brand"><div class="ps-hd-name">Productivity Shastra</div><div class="ps-hd-tagline">No Gyaan &nbsp;·&nbsp; Only Gain</div></div><div class="ps-hd-meta"><div class="ps-hd-day">Monday &nbsp;·&nbsp; Week 4</div><div class="ps-hd-date">April 28, 2026</div></div></div><div class="ps-red-rule"></div></div>
+  <div class="ps-hero"><div class="ps-hero-kicker">1 Mistake &nbsp;·&nbsp; 1 Solution</div><div class="ps-hero-title">You Are Delegating Tasks. You Are Not Delegating <em>Outcomes.</em> Significant Difference.</div></div>
+  <div class="ps-body">
+    <p class="ps-p">"I delegated it!" is something we hear often from business owners who, by Friday, are still doing everything themselves.</p>
+    <p class="ps-p">The uncomfortable truth: if you delegated a <strong>task</strong> but not the <strong>result</strong>, you did not really delegate. You outsourced your anxiety for a few hours and called it leadership.</p>
+    <div class="ps-sh"><span></span>The Mistake</div>
+    <p class="ps-p">You tell someone <em>what</em> to do but not <em>what success looks like.</em> Without a clear outcome tied to a specific deadline, the work either does not happen — or it comes back to you unfinished and your time is spent anyway.</p>
+    <div class="ps-quote"><div class="ps-quote-text">"The degree to which I can get my work done through others is the degree to which my power grows."</div><div class="ps-quote-attr">— <strong>Manan Vasa</strong></div></div>
+    <div class="ps-sh"><span></span>Outcome-First Delegation</div>
+    <ul class="ps-steps">
+      <li><div class="ps-step-n">1</div><div>State the <strong>result</strong> in past tense: "The client report was sent and acknowledged by 5pm Thursday."</div></li>
+      <li><div class="ps-step-n">2</div><div>Give a specific, non-negotiable deadline — day and time, not "soon."</div></li>
+      <li><div class="ps-step-n">3</div><div>Have the person repeat back the outcome to confirm genuine understanding.</div></li>
+      <li><div class="ps-step-n">4</div><div>Schedule a check-in <em>before</em> the deadline — not after it is already too late.</div></li>
+    </ul>
+    <div class="ps-callout"><p>💡 <strong>This week:</strong> Pick one task you have been holding onto. Delegate it — with an outcome statement and a hard deadline. Then let go completely.</p></div>
+  </div>
+  <div class="ps-cta"><div class="ps-cta-pre">Multiply yourself through your team.</div><div class="ps-cta-heading">The Free Workshop That Makes You a Leader</div><a class="ps-cta-btn" href="https://productivityshastra.com/">Register Now →</a></div>
+  <div class="ps-ft"><div class="ps-ft-rule"></div><p class="ps-ft-p">© Productivity Shastra &nbsp;·&nbsp; <a href="https://productivityshastra.com/">productivityshastra.com</a> &nbsp;·&nbsp; <a href="#">Unsubscribe</a></p></div>
+</div>
+</div>
+
+<!-- W4 TUE -->
+<div class="email-block" id="w4tue">
+<div class="copy-row"><button class="copy-btn" onclick="copyEmail('w4tue',this)">⧉ &nbsp;Copy HTML for Brevo</button></div>
+<div class="ps-wrap">
+  <div class="ps-hd"><div class="ps-hd-top"><div class="ps-hd-brand"><div class="ps-hd-name">Productivity Shastra</div><div class="ps-hd-tagline">No Gyaan &nbsp;·&nbsp; Only Gain</div></div><div class="ps-hd-meta"><div class="ps-hd-day">Tuesday &nbsp;·&nbsp; Week 4</div><div class="ps-hd-date">April 29, 2026</div></div></div><div class="ps-red-rule"></div></div>
+  <div class="ps-hero"><div class="ps-hero-kicker">Participant Story</div><div class="ps-hero-title">22 Employees. Zero Delegation. <em>Then He Learned to Let Go.</em></div></div>
+  <div class="ps-body">
+    <div class="ps-story"><div class="ps-story-tag">Real Story &nbsp;·&nbsp; Name Changed for Privacy</div><div class="ps-story-sub">Area: Team Management &amp; Delegation</div></div>
+    <p class="ps-p">Vikram runs a logistics operation with 22 employees. Despite the team, he personally approved every purchase order, every client quote, every delivery schedule. <em>"If I don't do it, it won't be done right,"</em> he told us.</p>
+    <p class="ps-p">He worked 14-hour days. His team worked 7. His business was not growing because everything flowed through one bottleneck — himself.</p>
+    <div class="ps-sh"><span></span>What We Identified</div>
+    <p class="ps-p">Vikram had confused <strong>control with leadership.</strong> He had 22 people he did not trust — which meant he functionally had a team of one. With a very expensive payroll attached.</p>
+    <div class="ps-quote"><div class="ps-quote-text">"Management is all about seeing and moving. I can only move what I can see."</div><div class="ps-quote-attr">— <strong>Manan Vasa</strong></div></div>
+    <div class="ps-sh"><span></span>What We Did</div>
+    <p class="ps-p">We built Vikram a simple visibility system: a weekly outcomes report from each team lead. Instead of being involved in every decision, he reviewed results twice a week and course-corrected where needed. Nothing more.</p>
+    <div class="ps-sh"><span></span>The Result</div>
+    <p class="ps-p">Within 3 months, he reclaimed 30 hours per week. Those hours went into 4 new client relationships — contributing to a 38% revenue increase in one quarter.</p>
+    <div class="ps-callout"><p>🎯 <strong>The question:</strong> Are you a leader — or a do-er who happens to employ other people? What would your team say if asked honestly?</p></div>
+  </div>
+  <div class="ps-cta"><div class="ps-cta-pre">Scale yourself. Scale your business.</div><div class="ps-cta-heading">Join the Workshop That Changes How You Lead</div><a class="ps-cta-btn" href="https://productivityshastra.com/">Register Free →</a></div>
+  <div class="ps-ft"><div class="ps-ft-rule"></div><p class="ps-ft-p">© Productivity Shastra &nbsp;·&nbsp; <a href="https://productivityshastra.com/">productivityshastra.com</a> &nbsp;·&nbsp; <a href="#">Unsubscribe</a></p></div>
+</div>
+</div>
+
+<!-- W4 WED -->
+<div class="email-block" id="w4wed">
+<div class="copy-row"><button class="copy-btn" onclick="copyEmail('w4wed',this)">⧉ &nbsp;Copy HTML for Brevo</button></div>
+<div class="ps-wrap">
+  <div class="ps-hd"><div class="ps-hd-top"><div class="ps-hd-brand"><div class="ps-hd-name">Productivity Shastra</div><div class="ps-hd-tagline">No Gyaan &nbsp;·&nbsp; Only Gain</div></div><div class="ps-hd-meta"><div class="ps-hd-day">Wednesday &nbsp;·&nbsp; Week 4</div><div class="ps-hd-date">April 30, 2026</div></div></div><div class="ps-red-rule"></div></div>
+  <div class="ps-hero"><div class="ps-hero-kicker">Concept &nbsp;·&nbsp; With Proof</div><div class="ps-hero-title">Write Your Goals in Past Tense. <em>Watch Your Brain</em> Come Alive.</div></div>
+  <div class="ps-body">
+    <p class="ps-p">This is perhaps the most counterintuitive — and most immediately powerful — tool we teach.</p>
+    <p class="ps-p"><strong>Do not write:</strong> <em>"I want to close 5 deals this month."</em><br><strong>Write instead:</strong> <em>"I closed 5 deals this month."</em></p>
+    <p class="ps-p">The shift in tense changes everything that follows.</p>
+    <div class="ps-sh"><span></span>Why It Works</div>
+    <p class="ps-p">When you write a goal in the future tense, your brain treats it as distant and uncertain — a wish. When you write it in past tense, your brain treats it as an accomplished fact that now requires explanation. It immediately begins generating the question: <strong><em>How did I make this happen?</em></strong></p>
+    <p class="ps-p">That question alone unlocks creative problem-solving that wishful thinking never accesses.</p>
+    <div class="ps-quote"><div class="ps-quote-text">"Results are always to be written in the past tense — so that your brain starts thinking: isko kiya kaise? How did I do this?"</div><div class="ps-quote-attr">— <strong>Manan Vasa</strong></div></div>
+    <div class="ps-sh"><span></span>Try It Right Now</div>
+    <ul class="ps-steps">
+      <li><div class="ps-step-n">1</div><div>Think of your single most important goal for May.</div></li>
+      <li><div class="ps-step-n">2</div><div>Write it exactly as if it has already happened — specific and concrete.</div></li>
+      <li><div class="ps-step-n">3</div><div>Read it out loud, slowly, three times.</div></li>
+      <li><div class="ps-step-n">4</div><div>Notice what your brain starts producing. It will surprise you.</div></li>
+    </ul>
+    <div class="ps-callout"><p>🔬 <strong>Proof:</strong> The language you use to describe your future shapes the quality of action you take today. Participants using past-tense goal writing consistently report higher completion rates on their weekly commitments — often within the first two weeks.</p></div>
+  </div>
+  <div class="ps-cta"><div class="ps-cta-pre">Make your goals inevitable — not hopeful.</div><div class="ps-cta-heading">Join the Workshop That Closes the Gap</div><a class="ps-cta-btn" href="https://productivityshastra.com/">Claim Your Seat →</a></div>
+  <div class="ps-ft"><div class="ps-ft-rule"></div><p class="ps-ft-p">© Productivity Shastra &nbsp;·&nbsp; <a href="https://productivityshastra.com/">productivityshastra.com</a> &nbsp;·&nbsp; <a href="#">Unsubscribe</a></p></div>
+</div>
+</div>
+
+<!-- W4 THU -->
+<div class="email-block" id="w4thu">
+<div class="copy-row"><button class="copy-btn" onclick="copyEmail('w4thu',this)">⧉ &nbsp;Copy HTML for Brevo</button></div>
+<div class="ps-wrap">
+  <div class="ps-hd"><div class="ps-hd-top"><div class="ps-hd-brand"><div class="ps-hd-name">Productivity Shastra</div><div class="ps-hd-tagline">No Gyaan &nbsp;·&nbsp; Only Gain</div></div><div class="ps-hd-meta"><div class="ps-hd-day">Thursday &nbsp;·&nbsp; Week 4</div><div class="ps-hd-date">May 1, 2026</div></div></div><div class="ps-red-rule"></div></div>
+  <div class="ps-hero"><div class="ps-hero-kicker">Quiz &nbsp;·&nbsp; Customer Relationship</div><div class="ps-hero-title">What Kind of <em>Customer Mindset</em> Are You Operating From Right Now?</div></div>
+  <div class="ps-body">
+    <p class="ps-p">Your relationship with customers reveals more about your business mindset than almost any other single factor. These three questions require absolute honesty.</p>
+    <div class="ps-quiz-wrap">
+      <div class="ps-q-label">Question 01</div>
+      <div class="ps-quiz"><div class="q">How do you feel internally when a customer negotiates your price?</div><div class="ps-opt"><div class="ps-opt-letter">A</div><div>Confident — I know the value and hold my ground with respect.</div></div><div class="ps-opt"><div class="ps-opt-letter">B</div><div>Slightly uncomfortable, but I manage it most of the time.</div></div><div class="ps-opt"><div class="ps-opt-letter">C</div><div>Anxious — I usually end up reducing the price.</div></div><div class="ps-opt"><div class="ps-opt-letter">D</div><div>Relieved to give a discount just to close and move on.</div></div></div>
+      <div class="ps-q-label">Question 02</div>
+      <div class="ps-quiz"><div class="q">How often do you proactively reach out to prospects with a clear, specific ask?</div><div class="ps-opt"><div class="ps-opt-letter">A</div><div>Every day — it is in my calendar as a non-negotiable block.</div></div><div class="ps-opt"><div class="ps-opt-letter">B</div><div>A few times a week when I remember to.</div></div><div class="ps-opt"><div class="ps-opt-letter">C</div><div>Occasionally, when something external prompts me.</div></div><div class="ps-opt"><div class="ps-opt-letter">D</div><div>Rarely — I wait for them to find me.</div></div></div>
+      <div class="ps-q-label">Question 03</div>
+      <div class="ps-quiz"><div class="q">If a customer is disrespectful or consistently unreasonable, what do you do?</div><div class="ps-opt"><div class="ps-opt-letter">A</div><div>Set a clear boundary, kindly and firmly, in the moment.</div></div><div class="ps-opt"><div class="ps-opt-letter">B</div><div>Tolerate it — the revenue feels more important than the boundary.</div></div><div class="ps-opt"><div class="ps-opt-letter">C</div><div>Complain to others privately but do nothing directly.</div></div><div class="ps-opt"><div class="ps-opt-letter">D</div><div>I have genuinely never considered that I have a choice in this.</div></div></div>
+    </div>
+    <div class="ps-quote"><div class="ps-quote-text">"Customer is not God. Give them respect — but do not let them sit on your head."</div><div class="ps-quote-attr">— <strong>Manan Vasa</strong></div></div>
+    <div class="ps-callout"><p>📩 Tell us your honest answers — and which customer relationship is your single biggest challenge right now. We read every reply personally.</p></div>
+  </div>
+  <div class="ps-cta"><div class="ps-cta-pre">Sell with confidence. Not from fear.</div><div class="ps-cta-heading">The Workshop That Resets Your Selling Identity</div><a class="ps-cta-btn" href="https://productivityshastra.com/">Join Free →</a></div>
+  <div class="ps-ft"><div class="ps-ft-rule"></div><p class="ps-ft-p">© Productivity Shastra &nbsp;·&nbsp; <a href="https://productivityshastra.com/">productivityshastra.com</a> &nbsp;·&nbsp; <a href="#">Unsubscribe</a></p></div>
+</div>
+</div>
+
+<!-- W4 FRI -->
+<div class="email-block" id="w4fri">
+<div class="copy-row"><button class="copy-btn" onclick="copyEmail('w4fri',this)">⧉ &nbsp;Copy HTML for Brevo</button></div>
+<div class="ps-wrap">
+  <div class="ps-hd"><div class="ps-hd-top"><div class="ps-hd-brand"><div class="ps-hd-name">Productivity Shastra</div><div class="ps-hd-tagline">No Gyaan &nbsp;·&nbsp; Only Gain</div></div><div class="ps-hd-meta"><div class="ps-hd-day">Friday &nbsp;·&nbsp; Week 4</div><div class="ps-hd-date">May 2, 2026</div></div></div><div class="ps-red-rule"></div></div>
+  <div class="ps-hero"><div class="ps-hero-kicker">World &nbsp;·&nbsp; Our Take</div><div class="ps-hero-title">The World Has a Time Poverty Epidemic. <em>You Do Not Have to Be a Statistic.</em></div></div>
+  <div class="ps-body">
+    <p class="ps-p">Research consistently shows that over 60% of global professionals feel they never have enough time. Economists now call this "time poverty" — having too much to do and too little time — a defining crisis of modern professional life.</p>
+    <p class="ps-p">The strange part: we have more time-saving technology than any generation in history. And we feel more time-starved than ever before.</p>
+    <div class="ps-sh"><span></span>Our Take</div>
+    <p class="ps-p">Time poverty is not a time problem. It is a <strong>priority problem.</strong> The epidemic is not caused by shortage — it is caused by an inability to say no, an addiction to performing busyness, and a complete absence of clarity about how each hour should be directed.</p>
+    <div class="ps-quote"><div class="ps-quote-text">"Time is more expensive than money. Time management is life management."</div><div class="ps-quote-attr">— <strong>Manan Vasa</strong></div></div>
+    <div class="ps-sh"><span></span>What Can Be Done</div>
+    <ul class="ps-steps">
+      <li><div class="ps-step-n">1</div><div>Stop treating time as something that happens to you. Start treating it as something you architect.</div></li>
+      <li><div class="ps-step-n">2</div><div>Audit one full week with radical honesty — where did your hours actually go, not where you think they went?</div></li>
+      <li><div class="ps-step-n">3</div><div>Eliminate one recurring activity this week that adds zero value to your goals.</div></li>
+      <li><div class="ps-step-n">4</div><div>Protect one hour daily for yourself. Non-negotiable. No exceptions.</div></li>
+    </ul>
+    <div class="ps-callout"><p>🌍 The epidemic is real. But it is also optional. Everyone who has attended this workshop and applied even 20% of the material has found time — not by working less, but by directing what they have with far greater intention.</p></div>
+  </div>
+  <div class="ps-cta"><div class="ps-cta-pre">Stop being time-poor. Start being time-wealthy.</div><div class="ps-cta-heading">Join the Free Workshop — 3.5 Hours That Change Everything</div><a class="ps-cta-btn" href="https://productivityshastra.com/">Register Free →</a></div>
+  <div class="ps-ft"><div class="ps-ft-rule"></div><p class="ps-ft-p">© Productivity Shastra &nbsp;·&nbsp; <a href="https://productivityshastra.com/">productivityshastra.com</a> &nbsp;·&nbsp; <a href="#">Unsubscribe</a></p></div>
+</div>
+</div>
+
+<!-- W4 SAT — FINAL EMAIL -->
+<div class="email-block" id="w4sat">
+<div class="copy-row"><button class="copy-btn" onclick="copyEmail('w4sat',this)">⧉ &nbsp;Copy HTML for Brevo</button></div>
+<div class="ps-wrap">
+  <div class="ps-hd"><div class="ps-hd-top"><div class="ps-hd-brand"><div class="ps-hd-name">Productivity Shastra</div><div class="ps-hd-tagline">No Gyaan &nbsp;·&nbsp; Only Gain</div></div><div class="ps-hd-meta"><div class="ps-hd-day">Saturday &nbsp;·&nbsp; Week 4</div><div class="ps-hd-date">May 3, 2026</div></div></div><div class="ps-red-rule"></div></div>
+  <div class="ps-hero"><div class="ps-hero-kicker">Final Reflection &nbsp;·&nbsp; Month Complete</div><div class="ps-hero-title">One Month In. <em>What Game</em> Are You Actually Playing in 2026?</div></div>
+  <div class="ps-body">
+    <p class="ps-p">This is the final email of the month. But if you have been reading, reflecting, and acting — this is not an ending. It is the beginning of something that compounds.</p>
+    <p class="ps-p">Sit with these. They are the deepest ones we have asked.</p>
+    <div class="ps-tq">"What baggage am I carrying from the past that is actively slowing down my present — and what would it genuinely feel like to set it down?"</div>
+    <div class="ps-tq">"What would I need to forgive myself for — completely — to enter the next chapter of my business with a clean, clear slate?"</div>
+    <div class="ps-tq">"One week is enough to turn everything around. What would I do differently if I believed that — not intellectually, but in my bones?"</div>
+    <div class="ps-tq">"If someone watched how I spend my time — would they be able to tell, with certainty, that I am serious about my goals? What would have to change for the answer to be an unambiguous yes?"</div>
+    <div class="ps-quote"><div class="ps-quote-text">"Bada bada bolo. Bada bada karo. What is the only way to manufacture power? Bolo aur karo." <br><span style="font-size:15px;">(Speak big. Do big. Say it — then do it.)</span></div><div class="ps-quote-attr">— <strong>Manan Vasa</strong></div></div>
+    <div class="ps-callout"><p>✍️ Write down the single commitment you are making to yourself for the next 30 days. Put it in your calendar — today, before this window closes. Then reply to this email and tell us what it is. We will hold it with you.</p></div>
+    <div class="ps-div"><div class="ps-div-dot"></div><div class="ps-div-dot"></div><div class="ps-div-dot"></div></div>
+    <p class="ps-closing">Thank you for this month. It has been a privilege. See you in the next one. 🙏</p>
+  </div>
+  <div class="ps-cta"><div class="ps-cta-pre">Ready to take everything further?</div><div class="ps-cta-heading">Join Productivity Shastra — The Workshop That Hands You The Keys</div><a class="ps-cta-btn" href="https://productivityshastra.com/">Register Now →</a></div>
+  <div class="ps-ft"><div class="ps-ft-rule"></div><p class="ps-ft-p">© Productivity Shastra &nbsp;·&nbsp; Altus Corp<br><a href="https://productivityshastra.com/">productivityshastra.com</a> &nbsp;·&nbsp; +91 91366 10410 &nbsp;·&nbsp; <a href="mailto:support@unleased.in">support@unleased.in</a><br><a href="#">Unsubscribe</a> &nbsp;·&nbsp; <a href="#">View in browser</a></p></div>
+</div>
+</div>
+
+</main>
+</div>
+
+<script>
+function show(id, btn) {
+  document.querySelectorAll('.email-block').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.day-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+  btn.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+}
+
+const EMAIL_STYLES = `<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;1,400&family=DM+Sans:wght@300;400;500;600&display=swap');
+  body{margin:0;padding:20px 0;background:#e8e7e4;font-family:Georgia,'Times New Roman',serif;}
+  .ps-wrap{max-width:600px;margin:0 auto;background:#ffffff;font-family:Georgia,'Times New Roman',serif;}
+  .ps-hd{background:#1A1A1A;}
+  .ps-hd-top{display:table;width:100%;border-bottom:1px solid #1e1e1e;}
+  .ps-hd-brand{display:table-cell;padding:22px 28px;border-right:1px solid #1e1e1e;width:70%;}
+  .ps-hd-name{font-family:'Playfair Display','Georgia',serif;font-size:18px;font-weight:700;letter-spacing:1px;color:#ffffff;}
+  .ps-hd-tagline{font-family:'DM Sans','Arial',sans-serif;font-size:9px;letter-spacing:3px;text-transform:uppercase;color:#555555;margin-top:4px;}
+  .ps-hd-meta{display:table-cell;padding:22px 28px;vertical-align:middle;text-align:right;}
+  .ps-hd-day{font-family:'DM Sans','Arial',sans-serif;font-size:9px;letter-spacing:3px;text-transform:uppercase;color:#C8102E;}
+  .ps-hd-date{font-family:'DM Sans','Arial',sans-serif;font-size:11px;color:#555555;}
+  .ps-red-rule{height:2px;background:#C8102E;font-size:0;line-height:0;}
+  .ps-hero{background:#1A1A1A;padding:44px 40px 40px;}
+  .ps-hero-kicker{font-family:'DM Sans','Arial',sans-serif;font-size:9px;letter-spacing:4px;text-transform:uppercase;color:#C8102E;margin-bottom:16px;}
+  .ps-hero-title{font-family:'Playfair Display','Georgia',serif;font-size:26px;line-height:1.35;font-weight:700;color:#ffffff;}
+  .ps-hero-title em{color:#C8102E;font-style:normal;}
+  .ps-body{padding:40px;background:#ffffff;}
+  .ps-p{font-family:'Georgia','Times New Roman',serif;color:#333333;font-size:15px;line-height:1.8;margin:0 0 18px 0;}
+  .ps-p strong{color:#1A1A1A;}
+  .ps-sh{font-family:'DM Sans','Arial',sans-serif;font-size:9px;letter-spacing:4px;text-transform:uppercase;color:#6B6B6B;margin:32px 0 14px;padding-bottom:10px;border-bottom:1px solid #D8D8D8;}
+  .ps-quote{margin:32px 0;padding:28px 32px;background:#F5F4F1;border-left:3px solid #C8102E;}
+  .ps-quote-text{font-family:'Cormorant Garamond','Georgia',serif;font-size:19px;line-height:1.6;font-style:italic;color:#1A1A1A;}
+  .ps-quote-attr{font-family:'DM Sans','Arial',sans-serif;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#6B6B6B;margin-top:12px;}
+  .ps-quote-attr strong{color:#C8102E;}
+  .ps-steps{list-style:none;margin:16px 0;padding:0;}
+  .ps-steps li{padding:14px 0;border-bottom:1px solid #f0f0ee;font-family:'Georgia',serif;font-size:15px;color:#333333;line-height:1.65;}
+  .ps-step-n{display:inline-block;width:26px;height:26px;border:1px solid #C8102E;color:#C8102E;font-family:'DM Sans','Arial',sans-serif;font-size:11px;font-weight:600;text-align:center;line-height:24px;margin-right:14px;vertical-align:top;margin-top:2px;}
+  .ps-callout{margin:28px 0;padding:20px 24px;border:1px solid #D8D8D8;border-top:2px solid #C8102E;background:#fafafa;}
+  .ps-callout p{font-family:'DM Sans','Arial',sans-serif;font-size:13px;color:#3A3A3A;line-height:1.65;margin:0;}
+  .ps-story{margin:20px 0;padding:20px 24px;background:#F5F4F1;border-top:2px solid #1A1A1A;}
+  .ps-story-tag{font-family:'DM Sans','Arial',sans-serif;font-size:9px;letter-spacing:3px;text-transform:uppercase;color:#6B6B6B;margin-bottom:6px;}
+  .ps-story-sub{font-family:'DM Sans','Arial',sans-serif;font-size:12px;color:#B0B0B0;}
+  .ps-quiz-wrap{margin:16px 0;}
+  .ps-q-label{font-family:'DM Sans','Arial',sans-serif;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#C8102E;margin-bottom:10px;}
+  .ps-quiz{border:1px solid #D8D8D8;background:#fafafa;padding:20px 22px;margin-bottom:14px;}
+  .ps-quiz .q{font-family:'Georgia',serif;font-size:15px;color:#1A1A1A;font-weight:bold;margin-bottom:14px;line-height:1.5;}
+  .ps-opt{padding:8px 0;border-bottom:1px solid #efefef;font-family:'DM Sans','Arial',sans-serif;font-size:13px;color:#444444;line-height:1.4;}
+  .ps-opt-letter{display:inline-block;width:20px;height:20px;border:1px solid #D8D8D8;font-size:10px;font-weight:600;text-align:center;line-height:18px;color:#6B6B6B;margin-right:10px;vertical-align:middle;}
+  .ps-tq{font-family:'Cormorant Garamond','Georgia',serif;font-size:21px;font-style:italic;line-height:1.55;color:#1A1A1A;padding:20px 0 20px 24px;border-left:2px solid #C8102E;margin:24px 0;}
+  .ps-cta{background:#1A1A1A;padding:40px;text-align:center;}
+  .ps-cta-pre{font-family:'DM Sans','Arial',sans-serif;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#555555;margin-bottom:10px;}
+  .ps-cta-heading{font-family:'Playfair Display','Georgia',serif;font-size:20px;color:#ffffff;margin-bottom:24px;}
+  .ps-cta-btn{display:inline-block;background:#C8102E;color:#ffffff;padding:14px 40px;font-family:'DM Sans','Arial',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;font-weight:600;text-decoration:none;}
+  .ps-ft{background:#080808;padding:28px 40px;}
+  .ps-ft-rule{height:1px;background:#1a1a1a;margin-bottom:20px;font-size:0;line-height:0;}
+  .ps-ft-p{font-family:'DM Sans','Arial',sans-serif;font-size:11px;color:#444444;line-height:1.9;text-align:center;}
+  .ps-ft-p a{color:#C8102E;text-decoration:none;}
+  .ps-closing{font-family:'Cormorant Garamond','Georgia',serif;font-size:14px;color:#B0B0B0;font-style:italic;text-align:center;padding:20px 0 4px;}
+</style>`;
+
+function copyEmail(id, btn) {
+  const block = document.getElementById(id);
+  const emailHTML = block.querySelector('.ps-wrap').outerHTML;
+  const full = `<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="UTF-8">\n<meta name="viewport" content="width=device-width,initial-scale=1.0">\n${EMAIL_STYLES}\n</head>\n<body>\n${emailHTML}\n</body>\n</html>`;
+  
+  navigator.clipboard.writeText(full).then(() => {
+    if (!btn) return;
+    const orig = btn.innerHTML;
+    btn.innerHTML = '✓ &nbsp;Copied!';
+    btn.classList.add('success');
+    setTimeout(() => { btn.innerHTML = orig; btn.classList.remove('success'); }, 2500);
+  });
+}
+</script>
+</body>
+</html>
