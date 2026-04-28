@@ -1,0 +1,1150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Altus Corp | May 2026 — 31 Email Templates</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800;900&family=Barlow+Condensed:wght@700;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+:root{
+  --red:#CC0000;
+  --red-dark:#aa0000;
+  --red-muted:#fff0f0;
+  --black:#0d0d0d;
+  --black2:#1a1a1a;
+  --black3:#2a2a2a;
+  --grey:#f4f4f4;
+  --grey2:#e8e8e8;
+  --grey3:#aaa;
+  --green:#1a7a40;
+  --green-bg:#e6f4ed;
+  --white:#ffffff;
+}
+
+/* ── BASE ── */
+html,body{height:100%;font-family:'Barlow',sans-serif;background:var(--grey);color:var(--black);-webkit-font-smoothing:antialiased;}
+
+/* ── TOP BAR ── */
+.topbar{
+  position:sticky;top:0;z-index:300;
+  background:var(--black);
+  display:flex;align-items:center;gap:0;
+  height:56px;
+  border-bottom:3px solid var(--red);
+}
+.topbar-logo{
+  display:flex;align-items:center;gap:12px;
+  padding:0 24px;height:100%;
+  border-right:1px solid var(--black3);
+}
+.topbar-logo img{height:30px;display:block;}
+.topbar-title{
+  padding:0 24px;flex:1;
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:18px;font-weight:800;letter-spacing:.5px;
+  color:var(--white);text-transform:uppercase;
+}
+.topbar-title span{color:var(--red);}
+.topbar-badge{
+  margin-left:auto;
+  padding:0 24px;height:100%;display:flex;align-items:center;
+  border-left:1px solid var(--black3);
+  font-size:11px;font-weight:600;color:var(--grey3);
+  letter-spacing:.3px;
+  white-space:nowrap;
+}
+
+/* ── LAYOUT ── */
+.layout{display:flex;height:calc(100vh - 56px);}
+
+/* ── SIDEBAR ── */
+.sidebar{
+  width:256px;flex-shrink:0;
+  background:var(--black2);
+  overflow-y:auto;
+  border-right:1px solid var(--black3);
+}
+.sidebar::-webkit-scrollbar{width:4px;}
+.sidebar::-webkit-scrollbar-track{background:var(--black2);}
+.sidebar::-webkit-scrollbar-thumb{background:var(--black3);}
+
+.s-item{
+  padding:12px 18px 11px;
+  cursor:pointer;
+  border-bottom:1px solid rgba(255,255,255,.05);
+  transition:background .12s;
+  position:relative;
+}
+.s-item::before{
+  content:'';position:absolute;left:0;top:0;bottom:0;width:3px;
+  background:transparent;transition:background .12s;
+}
+.s-item:hover{background:rgba(255,255,255,.04);}
+.s-item:hover::before{background:rgba(204,0,0,.5);}
+.s-item.active{background:rgba(204,0,0,.12);}
+.s-item.active::before{background:var(--red);}
+.s-num{
+  font-size:9px;font-weight:700;letter-spacing:1.2px;
+  color:var(--grey3);text-transform:uppercase;
+  margin-bottom:4px;
+}
+.s-item.active .s-num{color:var(--red);}
+.s-day{
+  font-size:11px;font-weight:700;color:var(--white);
+  line-height:1.35;
+}
+.s-theme{
+  font-size:10px;font-weight:500;color:#888;
+  margin-top:2px;line-height:1.3;
+}
+
+/* ── MAIN PANEL ── */
+.main{flex:1;overflow-y:auto;background:var(--grey);}
+.main::-webkit-scrollbar{width:5px;}
+.main::-webkit-scrollbar-thumb{background:var(--grey2);}
+
+/* ── EMAIL CARD ── */
+.email-card{
+  background:var(--white);
+  margin:20px;
+  border-radius:0;
+  box-shadow:0 2px 20px rgba(0,0,0,.07);
+  border-top:4px solid var(--red);
+  overflow:hidden;
+}
+
+/* ── CARD HEADER ── */
+.card-head{
+  padding:22px 28px 18px;
+  border-bottom:1px solid var(--grey2);
+  background:var(--white);
+}
+.card-head-top{
+  display:flex;align-items:center;gap:12px;
+  margin-bottom:18px;
+}
+.email-num{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:40px;font-weight:900;
+  color:var(--red);line-height:1;letter-spacing:-1px;
+  flex-shrink:0;
+}
+.email-meta-right{flex:1;}
+.email-date{
+  font-size:10px;font-weight:700;letter-spacing:1.2px;
+  color:var(--grey3);text-transform:uppercase;
+  margin-bottom:5px;
+}
+.email-headline-label{
+  font-size:17px;font-weight:800;color:var(--black);
+  line-height:1.3;
+}
+
+/* ── FIELD ROWS ── */
+.field-row{
+  display:flex;align-items:stretch;
+  border:1.5px solid var(--grey2);
+  border-radius:0;
+  margin-bottom:10px;
+  overflow:hidden;
+  transition:border-color .15s;
+}
+.field-row:hover{border-color:#ccc;}
+.field-label{
+  background:var(--black);
+  color:var(--white);
+  font-size:9px;font-weight:800;letter-spacing:1.4px;
+  text-transform:uppercase;
+  padding:0 14px;
+  display:flex;align-items:center;
+  min-width:100px;
+  flex-shrink:0;
+  line-height:1.3;
+}
+.field-value{
+  flex:1;
+  padding:11px 16px;
+  font-size:13px;color:var(--black);
+  line-height:1.55;font-weight:500;
+  background:var(--white);
+  display:flex;align-items:center;
+}
+.field-value .brevo-tag{
+  display:inline-block;
+  background:#fff0f0;color:var(--red);
+  font-family:'Courier New',monospace;
+  font-size:11px;font-weight:700;
+  padding:1px 6px;border-radius:3px;
+  margin-right:4px;
+}
+.copy-btn{
+  border:none;background:var(--black);color:var(--white);
+  padding:0 20px;
+  font-size:11px;font-weight:800;letter-spacing:.8px;
+  text-transform:uppercase;cursor:pointer;
+  flex-shrink:0;
+  transition:background .2s,color .2s;
+  white-space:nowrap;
+}
+.copy-btn:hover{background:var(--red);}
+.copy-btn.copied{
+  background:var(--green)!important;
+  color:#fff!important;
+}
+
+/* ── COPY HTML BUTTON ── */
+.copy-html-btn{
+  width:100%;
+  border:none;
+  background:var(--red);
+  color:var(--white);
+  padding:16px 28px;
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:18px;font-weight:800;letter-spacing:1px;
+  text-transform:uppercase;
+  cursor:pointer;
+  transition:background .2s;
+  display:flex;align-items:center;justify-content:center;
+  gap:10px;
+  margin-top:10px;
+}
+.copy-html-btn:hover{background:var(--red-dark);}
+.copy-html-btn.copied{background:var(--green)!important;}
+.copy-html-btn .btn-icon{font-size:20px;}
+
+/* ── PREVIEW ── */
+.preview-section{
+  border-top:1px solid var(--grey2);
+  margin-top:6px;
+}
+.preview-label-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:12px 28px;
+  background:var(--black);
+}
+.preview-label-bar span{
+  font-size:10px;font-weight:800;letter-spacing:1.2px;
+  text-transform:uppercase;color:var(--grey3);
+}
+.preview-label-bar strong{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:14px;font-weight:800;color:var(--white);
+  letter-spacing:.5px;
+}
+.preview-frame{
+  width:100%;height:700px;border:none;display:block;
+  background:var(--white);
+}
+
+/* ── HIDDEN TEXTAREA (copy fallback) ── */
+#_cpta{position:fixed;top:-9999px;left:-9999px;opacity:0;pointer-events:none;}
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="topbar-logo">
+    <img src="https://res.cloudinary.com/drwoydou3/image/upload/v1777300803/ChatGPT_Image_Apr_23_2026_11_54_33_PM_km0ken.png" alt="Altus Corp">
+  </div>
+  <div class="topbar-title">Altus Corp &nbsp;/&nbsp; <span>May 2026</span> &nbsp;/&nbsp; 31 Email Templates</div>
+  <div class="topbar-badge">support@unleashed.in</div>
+</div>
+
+<!-- LAYOUT -->
+<div class="layout">
+  <div class="sidebar" id="sidebar"></div>
+  <div class="main" id="main">
+    <div style="display:flex;align-items:center;justify-content:center;height:100%;color:#aaa;font-size:14px;font-weight:600;letter-spacing:.5px;">← SELECT AN EMAIL</div>
+  </div>
+</div>
+
+<!-- HIDDEN COPY TEXTAREA -->
+<textarea id="_cpta"></textarea>
+
+
+<script>
+// ─────────────────────────────────────────────────────────────
+// CONSTANTS
+// ─────────────────────────────────────────────────────────────
+const LOGO = "https://res.cloudinary.com/drwoydou3/image/upload/v1777300803/ChatGPT_Image_Apr_23_2026_11_54_33_PM_km0ken.png";
+const PSO  = "https://us02web.zoom.us/meeting/register/tZMvcOqqrjIoHtU4dRYD33-bFc0m0VNyRnGq";
+const IG   = "https://www.instagram.com/manan_vasa/";
+const LI   = "https://www.linkedin.com/in/mananvasa/";
+const FB   = "https://www.facebook.com/manan.vasa.1/";
+const YT   = "https://www.youtube.com/@MananVasa";
+
+// ─────────────────────────────────────────────────────────────
+// 31 EMAIL OBJECTS
+// ─────────────────────────────────────────────────────────────
+const emails = [
+
+// ── 01 ──────────────────────────────────────────────────────
+{date:"1 May 2026",day:"Friday",theme:"🚀 Welcome to May — The Game Starts Now",
+subject:"May Has Begun. Are You Playing — Or Just Watching?",
+preview:"One powerful mindset shift to set the tone for the entire month ahead.",
+headline:"The Month Is Yours. If You Choose to Play.",
+body:`<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">A new month is not just a change on the calendar. It is a reset — a rare opportunity to step back, look at the scoreboard honestly, and decide what kind of player you want to be.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Here is the uncomfortable truth that most business owners never face directly: <strong>most of us are spectators in our own businesses.</strong> We watch problems accumulate without addressing them. We observe our own calendar fill with other people's priorities. We see opportunities pass and tell ourselves "next month." And then next month arrives — and the pattern repeats.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">A spectator reacts. A player decides. And the difference between reacting and deciding is the difference between a business that runs you and a business that you run.</p>
+<div style="background:#1a1a1a;padding:20px 24px;margin:22px 0;border-radius:6px;">
+<p style="font-size:15px;color:#fff;line-height:1.8;margin:0;">Every day is a new opportunity to step back, look at the scoreboard honestly, and decide what kind of player you want to be. <strong style="color:#CC0000;">Decide. Don't react.</strong></p>
+</div>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0;">The game is on. Let's play.</p>`,
+quote:"A spectator never influences the outcome of the game.",
+quoteAuthor:"— CA Manan Vasa"},
+
+// ── 02 ──────────────────────────────────────────────────────
+{date:"2 May 2026",day:"Saturday",theme:"📚 The Learning-Doing Gap",
+subject:"Most People Know What to Do. Almost Nobody Does It.",
+preview:"The gap between knowing and doing is where most businesses quietly die.",
+headline:"Knowledge Is Not Power. Applied Knowledge Is.",
+body:`<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Here is something I have observed across 1,500+ businesses and 200+ industries over more than two decades: the biggest problem most business owners face is not a lack of knowledge. It is a failure to act on the knowledge they already have.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Most founders know they should have a structured sales process. They know they should delegate more. They know their time is going to the wrong things. They know they need to have that difficult conversation with that one team member. They know all of this — and they don't do it.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Human beings are, by nature, <strong>very good planners and very bad doers.</strong> We are extraordinarily skilled at generating insight and extraordinarily resistant to changing the behaviour that the insight demands.</p>
+<div style="background:#f5f5f5;border-left:4px solid #CC0000;padding:18px 22px;margin:22px 0;border-radius:0 6px 6px 0;">
+<p style="font-size:12px;font-weight:800;color:#CC0000;letter-spacing:.8px;text-transform:uppercase;margin:0 0 10px;">The Real Question to Ask Yourself</p>
+<p style="font-size:15px;color:#1a1a1a;line-height:1.8;margin:0;">What is one thing you have known — clearly, for months — that needs to change in your business, and that you have not yet acted on? Write it down. Then write one specific action you can take in the next 48 hours that begins to address it. Not a plan. An action. There is a difference.</p>
+</div>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">The shelf-life of an insight is very short. Within days, the clarity fades. The urgency disappears. And people return to exactly the same patterns. The only way to extend the life of a good insight is to immediately convert it into a scheduled action.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0;">Growth does not live in what you know. It lives in what you do — consistently, deliberately, and without waiting for the perfect moment.</p>`,
+quote:"Sikhna hai toh seminar mein jana hai. Karna hai toh workshop mein jana hai.",
+quoteAuthor:"— CA Manan Vasa"},
+
+// ── 03 ──────────────────────────────────────────────────────
+{date:"3 May 2026",day:"Sunday",theme:"💭 Sunday Reflection — Spectator or Player?",
+subject:"Are You Playing the Game — Or Just Watching?",
+preview:"Most business owners are spectators in their own business. Are you one of them?",
+headline:"The Uncomfortable Truth About Business Ownership.",
+body:`<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Sunday is the day most of us pause — and in that pause, something powerful can happen if we're willing to be honest with ourselves.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Here is a question I want you to sit with today: <strong>Are you running your business — or has your business been running you?</strong></p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">There's a version of business ownership that looks like activity — you're always in meetings, always responding to messages, always solving someone else's problem. You're busy. Visibly busy. But if someone asked you to name the single most important thing you did this week that moved your business forward, could you answer clearly?</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Spectators watch the game happen. They react to it. They comment on it. But they never influence the outcome. The player — the one who is <em>in</em> the game — makes decisions, takes risks, and shapes results.</p>
+<div style="background:#f5f5f5;border-left:4px solid #CC0000;padding:18px 22px;margin:22px 0;border-radius:0 6px 6px 0;">
+<p style="font-size:12px;font-weight:800;color:#CC0000;letter-spacing:.8px;text-transform:uppercase;margin:0 0 10px;">Reflect On This Today</p>
+<p style="font-size:15px;color:#1a1a1a;line-height:1.8;margin:0;">• What was the biggest decision I made in my business this week?<br>• Was I reactive or proactive this week?<br>• What is one move — a real move — I can make in the next 7 days that only I can make?</p>
+</div>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0;">The game is happening. Every single day. The only question is: are you in it?</p>`,
+quote:"Agar aap khel hi nahi rahe ho, toh jeet ya haar ka toh sawaal hi nahi uthta.",
+quoteAuthor:"— CA Manan Vasa"},
+
+// ── 04 ──────────────────────────────────────────────────────
+{date:"4 May 2026",day:"Monday",theme:"💪 Monday Motivation — Survival vs Growth",
+subject:"Survival and Growth Cannot Coexist. Choose One.",
+preview:"Every comfort-zone decision is a growth killer. Here's what that really means.",
+headline:"The Enemy of Your Growth Is Living Inside Your Business.",
+body:`<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Happy Monday. Let's start the week with something that might be uncomfortable to hear — and that's exactly why you need to hear it.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;"><strong>Survival and growth cannot coexist.</strong> They are not on the same road. They are not even in the same direction.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Survival mode looks like this: you keep the same clients because they're comfortable, even though they don't pay enough. You don't have that difficult conversation with your employee because you're afraid of the conflict. You delay the investment in your systems because you're "waiting to see how this quarter goes."</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Every one of those is a survival decision. And every survival decision costs you a growth opportunity. The two cannot coexist — the moment you choose comfort, you've made your choice.</p>
+<div style="background:#1a1a1a;padding:20px 24px;margin:22px 0;border-radius:6px;">
+<p style="font-size:15px;color:#fff;line-height:1.8;margin:0;">The businesses that grow are the ones where the founder is willing to <strong style="color:#CC0000;">be uncomfortable consistently</strong> — in their sales conversations, in their people decisions, in their financial commitments.</p>
+</div>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">This week, identify one survival decision you've been making. Then make the growth decision instead. One decision. That's all it takes to change the direction of your business.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0;">Rukna nahi hai. Jhukna nahi hai. Let's go.</p>`,
+quote:"Growth and survival are enemies to each other.",
+quoteAuthor:"— CA Manan Vasa"},
+
+// ── 05 ──────────────────────────────────────────────────────
+{date:"5 May 2026",day:"Tuesday",theme:"⏰ Time Insight — Time Is More Than Money",
+subject:"Time Is Not Money. It's Something Far More Valuable.",
+preview:"Here's a completely different way to think about your hours — and why it changes everything.",
+headline:"You've Been Thinking About Time All Wrong.",
+body:`<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">We've all heard it — "time is money." It's repeated so often that we've stopped questioning it. But I want to offer you a different frame today — one that has fundamentally shifted how some of the most productive people I know operate.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;"><strong>Time is not money. Time is more expensive than money.</strong></p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Here's why: money, if lost, can be earned back. You can generate more money — through a good month of sales, a new client, a recovered receivable. But time, once spent, cannot be recovered. Not a single second of it. Every hour you spend on a low-value task is gone. Permanently.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">This is not a philosophical point. It has direct financial consequences. If you are spending 3 hours a day on tasks that a ₹15,000/month employee could do — you are burning the hours that only the founder, the visionary, the decision-maker can use.</p>
+<div style="background:#f5f5f5;border-left:4px solid #CC0000;padding:18px 22px;margin:22px 0;border-radius:0 6px 6px 0;">
+<p style="font-size:12px;font-weight:800;color:#CC0000;letter-spacing:.8px;text-transform:uppercase;margin:0 0 10px;">One Exercise for Today</p>
+<p style="font-size:15px;color:#1a1a1a;line-height:1.8;margin:0;">Write down every task you did yesterday. Next to each, write: "Could someone else have done this?" Be honest. You may be shocked by how much founder-level time is going to non-founder-level work.</p>
+</div>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0;">How you spend your time determines how much you can earn. Full stop.</p>`,
+quote:"Time is more expensive than money. Time Management is life management.",
+quoteAuthor:"— CA Manan Vasa"},
+
+// ── 06 ──────────────────────────────────────────────────────
+{date:"6 May 2026",day:"Wednesday",theme:"📅 Wednesday Tip — Schedule = Commitment",
+subject:"If It's Not on Your Calendar, You're Lying to Yourself.",
+preview:"Every unscheduled intention is just a wish. Here's the rule that changes that.",
+headline:"The Most Honest Thing Your Calendar Reveals About You.",
+body:`<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Wednesday tip. Short, sharp, actionable.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">There is a concept I share with almost every business owner I work with, and it is the one most people resist the hardest — because it exposes them completely. Here it is:</p>
+<p style="font-size:18px;color:#CC0000;font-weight:700;line-height:1.6;margin:0 0 18px;text-align:center;">"If I don't schedule it,<br>it simply means I am lying.<br>I have no commitment to doing it."</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Think about all the things you've said this week: <em>"I'll call that client."</em> <em>"I'll review the P&L."</em> <em>"I'll sit with my team on strategy."</em> If none of those have a specific time block in your calendar — they're not commitments. They're wishes dressed up in responsible-sounding language.</p>
+<div style="background:#f5f5f5;border-left:4px solid #CC0000;padding:18px 22px;margin:22px 0;border-radius:0 6px 6px 0;">
+<p style="font-size:12px;font-weight:800;color:#CC0000;letter-spacing:.8px;text-transform:uppercase;margin:0 0 10px;">The Scheduling Rule</p>
+<p style="font-size:15px;color:#1a1a1a;line-height:1.8;margin:0;">If you are committed to something → schedule it.<br>If you want to do something → schedule it.<br>If you are interested in something → schedule it.<br>If you are accountable for something → schedule it.<br>If you are willing to do something → schedule it.<br><br>No schedule = No commitment.</p>
+</div>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0;">Open your calendar right now. What important thing is missing from it this week? Put it in. That's your action for today.</p>`,
+quote:"If I don't schedule it, it simply means I am lying; I have no commitment to doing it.",
+quoteAuthor:"— CA Manan Vasa"},
+
+// ── 07 ──────────────────────────────────────────────────────
+{date:"7 May 2026",day:"Thursday",theme:"🌟 Story — 3x Sales in 4 Months",
+subject:"He Was 'Too Busy' — Then His Sales Grew 3x in 4 Months.",
+preview:"One question from Manan changed how he sees his time and energy forever.",
+headline:"One Question That Rewired a Founder's Entire Approach.",
+body:`<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">I want to share something with you today — a real story from someone who, not too long ago, was exactly where many of you are right now.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">He was a business owner. Experienced. Working hard. By most external measures, he looked like someone who had it together. But when we sat down together, the pattern was familiar: constant firefighting, doing work his team should have been doing, and a creeping feeling that despite all the effort — the revenue wasn't moving.</p>
+<div style="background:#f5f5f5;border-radius:6px;padding:20px 24px;margin:22px 0;border-left:4px solid #CC0000;">
+<p style="font-size:15px;color:#1a1a1a;line-height:1.8;font-style:italic;margin:0 0 10px;">"Working with Manan Vasa as my business coach has been a transformative experience. Through his PS to CQ and Make It Happen frameworks, he completely reshaped how I approach business. In just four months, my sales have grown 3x."</p>
+<p style="font-size:13px;color:#CC0000;font-weight:700;margin:0;">— Altus Corp Client</p>
+</div>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">One question I asked him early in our work together still echoes in his mind: <strong>"Are you really busy — or are you just doing aimless business?"</strong></p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">That single line changed his perspective on how he spends his time and energy. When you stop measuring your worth by your busyness and start measuring it by your output — everything shifts.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0;">3x sales. 4 months. No new marketing budget. No new team. Just a new relationship with time, focus, and how work gets done. That's what changing one belief — and one habit — actually delivers.</p>`,
+quote:"The idea that I have about how my time goes is very different from the reality of how my time actually goes — and this difference has a huge impact on my productivity.",
+quoteAuthor:"— CA Manan Vasa"},
+
+// ── 08 ──────────────────────────────────────────────────────
+{date:"8 May 2026",day:"Friday",theme:"🔥 Friday Fire — Effort Is Not the Currency",
+subject:"You Don't Get Paid for Effort. Full Stop.",
+preview:"The world doesn't reward the hardest workers. Here's what it actually rewards.",
+headline:"Hard Work Is Not a Business Strategy.",
+body:`<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Friday. End of the week. You've worked hard all five days. Maybe even six. And as you look at your numbers — are they where you expected them to be?</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">If the answer is no — and you're confused about why, because you know you've been putting in the effort — this email is for you.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;"><strong>Life does not pay you for effort. Business does not reward hours logged.</strong> The market rewards results. And results come not from how hard you try, but from how strategically you act.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Most business owners I work with are not lazy. They are extraordinarily hardworking people. That's not the problem. The problem is that effort without a clear system, without a sales process, without prioritisation — is effort that leaks. It goes everywhere and shows up nowhere on your P&L.</p>
+<div style="background:#1a1a1a;padding:20px 24px;margin:22px 0;border-radius:6px;">
+<p style="font-size:15px;color:#fff;line-height:1.8;margin:0;">The question is not: <em>"Am I working hard enough?"</em><br>The question is: <strong style="color:#CC0000;">"Am I working on the right things — in the right order — with the right system?"</strong></p>
+</div>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Sales is the origin of your business. It is the Gangotri — the source river. Everything else flows from it. And yet most business owners treat sales as one department among many, instead of the heartbeat of everything.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0;">This weekend, ask yourself: where exactly did my effort go this week — and did it bring in revenue?</p>`,
+quote:"You don't get paid for effort; you get paid for bringing in sales.",
+quoteAuthor:"— CA Manan Vasa"},
+
+// ── 09 ──────────────────────────────────────────────────────
+{date:"9 May 2026",day:"Saturday",theme:"🔍 Weekend Challenge — Business Dependency Audit",
+subject:"8 Questions. 2 Minutes. Complete Honesty Required.",
+preview:"Is your business secretly dependent on you? Take the audit this weekend.",
+headline:"Find Out If Your Business Can Run Without You.",
+body:`<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Saturday challenge. This one takes 2 minutes and could change the next 6 months of your business.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">One of the most important questions I ask founders before we begin working together is simple: <strong>Does your business need you to function — or does it work without you?</strong></p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Most founders have built businesses that are — structurally — completely dependent on them. The moment they step away, things slow down or fall apart. That is not a business. That is a self-employment arrangement with extra steps.</p>
+<div style="background:#f5f5f5;border-left:4px solid #CC0000;padding:18px 22px;margin:22px 0;border-radius:0 6px 6px 0;">
+<p style="font-size:12px;font-weight:800;color:#CC0000;letter-spacing:.8px;text-transform:uppercase;margin:0 0 12px;">Your Audit — Answer Honestly (Yes / No)</p>
+<p style="font-size:15px;color:#1a1a1a;line-height:2;margin:0;">1. Does your business slow down when you are unavailable?<br>2. Does your strategy live in your head rather than on paper?<br>3. Do you regularly find yourself doing other people's work?<br>4. Do you lack a live financial dashboard that shows business truth?<br>5. Do team members escape accountability because KRAs aren't defined?<br>6. Has revenue been flat or inconsistent for 12+ months?<br>7. Do you experience cash-flow anxiety even in decent months?<br>8. Have you tried coaching/consulting before — and returned to the same place?</p>
+</div>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0;"><strong>YES to 4 or more?</strong> Your business has a structural dependency problem. And the longer it goes unaddressed, the more it costs you — in money, in freedom, in health. The good news: it is fixable. And fixing it starts with seeing it clearly.</p>`,
+quote:"The degree to which I can get my work done through others is the degree to which my power grows.",
+quoteAuthor:"— CA Manan Vasa"},
+
+// ── 10 ──────────────────────────────────────────────────────
+{date:"10 May 2026",day:"Sunday",theme:"🎯 Sunday Reflection — The Purpose Question",
+subject:"No Purpose, No Life. No Purpose, No Business.",
+preview:"Sunday is the best time to ask the most important question you'll ever ask yourself.",
+headline:"If You Don't Know Your Why, Your What Is Just Noise.",
+body:`<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Sunday reflection. Today's question is the most important one I know.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Why does your business exist?</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Not the surface answer — "to make money" or "to serve customers." Go deeper. <strong>What is the reason your business should exist in the world?</strong> What would be lost if it disappeared tomorrow? What problem are you, uniquely, positioned to solve?</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Most people don't know why they do what they do. They wake up, they go through the motions, they respond to the loudest urgency in front of them — and call it a productive day. But acting without purpose doesn't make you a business owner. It makes you a very busy machine.</p>
+<div style="background:#f5f5f5;border-left:4px solid #CC0000;padding:18px 22px;margin:22px 0;border-radius:0 6px 6px 0;">
+<p style="font-size:12px;font-weight:800;color:#CC0000;letter-spacing:.8px;text-transform:uppercase;margin:0 0 10px;">Reflect on This Today</p>
+<p style="font-size:15px;color:#1a1a1a;line-height:1.8;margin:0;">• If my numbers are not happening, my energy is not correct.<br>• If my energy is not correct, I must go back and check my purpose.<br>• Does the way I spend my week actually reflect my stated purpose?</p>
+</div>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Purpose khatm — position khatm. Purpose khatm — department khatm. Purpose khatm — business khatm. When your reason for existing disappears, everything built on top of it eventually follows.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0;">Take 20 minutes today to write your purpose. Not as a mission statement. As a personal declaration of why you show up.</p>`,
+quote:"No purpose, no action. If there is a purpose, you will take action automatically.",
+quoteAuthor:"— CA Manan Vasa"},
+
+// ── 11 ──────────────────────────────────────────────────────
+{date:"11 May 2026",day:"Monday",theme:"💪 Monday Motivation — Experiment More",
+subject:"Life Rewards Experiments. Not Effort.",
+preview:"Stop trying harder. Start trying differently. Here's why that shift changes everything.",
+headline:"The Business Owner Who Experiments Always Beats the One Who Just Works Hard.",
+body:`<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">New week. New frame.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">This week, I want you to shift one fundamental belief: that effort is the currency of success. It isn't. <strong>Experimentation is.</strong></p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Think about how you've been approaching your business. Are you doing the same things — just harder? Working more hours? Pushing your team more? Running more ads? Or are you actually trying new approaches, testing what works, learning from what doesn't, and adjusting?</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">We associate stigma with failure. So we avoid experiments that might fail. We stick to the safe route — the proven method, the comfortable approach. But the safe route is a slow death in a competitive world. It is survival mode, not growth mode.</p>
+<div style="background:#1a1a1a;padding:20px 24px;margin:22px 0;border-radius:6px;">
+<p style="font-size:15px;color:#fff;line-height:1.8;margin:0;">I do not expect you to believe every word I say. I expect you to <strong style="color:#CC0000;">take what seems useful, test it for yourself</strong>, and if it proves unhelpful — discard it. That is the spirit of experimentation.</p>
+</div>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">This week: pick one thing you've been doing the same way for 6+ months. Try it differently. Change the approach, the timing, the conversation, the ask. <em>Experiment.</em></p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0;">You are not rewarded for the experiments you run. You are rewarded for the results they generate. But results never come without the willingness to experiment first.</p>`,
+quote:"Life rewards you for experimentation, not for outcomes.",
+quoteAuthor:"— CA Manan Vasa"},
+
+// ── 12 ──────────────────────────────────────────────────────
+{date:"12 May 2026",day:"Tuesday",theme:"💰 Sales Insight — Two Types of Customers",
+subject:"There Are Only 2 Types of Customers in the World.",
+preview:"Once you see this, the way you approach every prospect will never be the same.",
+headline:"The Mindset That Turns Every Conversation Into an Opportunity.",
+body:`<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Sales is the Gangotri of your business — the source from which everything else flows. And yet most business owners treat it as an afterthought, a necessary evil, or something they'll "get to when they have the time."</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Today I want to share a single reframe that changes the entire emotional experience of selling.</p>
+<div style="background:#CC0000;padding:22px 26px;margin:22px 0;border-radius:6px;text-align:center;">
+<p style="font-size:18px;color:#fff;font-weight:700;line-height:1.6;margin:0;">"There are only two types of customers in the world:<br>Those who have bought from me —<br>and those who are <em>going to</em> buy from me."</p>
+</div>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Read that again. When you carry this belief, rejection stops being rejection. A "not right now" is just a "not yet." A prospect who hasn't decided is simply a customer whose timing hasn't arrived.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">This is not denial or toxic positivity. It's a functional, strategic mindset that keeps you in the game long enough to close. Salespeople who quit after the first or second "no" are spectators. The ones who stay in — with patience, value, and the right follow-up — are the ones who build businesses.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;"><strong>Before your next sales meeting, ask yourself:</strong> "If I already knew this person was going to buy from me eventually — how would I show up in that meeting differently?"</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0;">That answer is your selling superpower.</p>`,
+quote:"Duniya mein 2 hi type ke log hain: jo mere saath dhanda kar chuke hain aur jo mere saath dhanda karne wale hain.",
+quoteAuthor:"— CA Manan Vasa"},
+
+// ── 13 ──────────────────────────────────────────────────────
+{date:"13 May 2026",day:"Wednesday",theme:"📡 Wednesday Tip — WIIFM",
+subject:"Before Your Next Meeting, Ask This One Question.",
+preview:"Most people go into meetings thinking about themselves. The greats do this instead.",
+headline:"What's In It For Them? (The Question Most Skip.)",
+body:`<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Wednesday tip. One question. Massive impact.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Before your next meeting — with a client, a prospect, an employee, a partner — pause for 60 seconds and ask yourself: <strong>"What is in it for them?"</strong></p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Not what you want to get out of it. Not what you want to say. Not your agenda or your numbers or your needs. What does the person sitting across from you — or on the other end of the Zoom — <em>actually</em> need? What are they hoping for? What are they afraid of? What would make this meeting feel worthwhile for them?</p>
+<div style="background:#f5f5f5;border-left:4px solid #CC0000;padding:18px 22px;margin:22px 0;border-radius:0 6px 6px 0;">
+<p style="font-size:12px;font-weight:800;color:#CC0000;letter-spacing:.8px;text-transform:uppercase;margin:0 0 10px;">The Four Questions to Ask Before Every Meeting</p>
+<p style="font-size:15px;color:#1a1a1a;line-height:1.8;margin:0;">1. What is in it for them?<br>2. What experience do I want to leave them with?<br>3. What is in it for me?<br>4. What experience do I want to leave myself with?</p>
+</div>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">When you show up knowing the answer to those four questions — your presence changes. Your listening changes. Your ability to connect, persuade, and close changes.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0;">Sales happens in listening. Sales happens in pauses. It starts with genuinely caring about what the other person needs. Try this today.</p>`,
+quote:"Sales happen in listening; sales happen in pauses.",
+quoteAuthor:"— CA Manan Vasa"},
+
+// ── 14 ──────────────────────────────────────────────────────
+{date:"14 May 2026",day:"Thursday",theme:"📈 Real Result — ₹29 Cr to ₹84 Cr",
+subject:"₹29 Cr to ₹84 Cr. Here's What Actually Changed.",
+preview:"This isn't about motivation. It's about what gets built when you work with a system.",
+headline:"From ₹1.2 Cr/Month to ₹5 Cr/Month. The Kompress India Story.",
+body:`<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Numbers don't lie. People can misrepresent effort, spin narrative, or explain away failures — but revenue numbers sit there in the P&L, completely honest and completely indifferent to excuses.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Let me share a result that speaks for itself.</p>
+<div style="background:#f5f5f5;border-radius:6px;padding:22px 26px;margin:22px 0;">
+<p style="font-size:12px;font-weight:800;color:#CC0000;letter-spacing:.8px;text-transform:uppercase;margin:0 0 14px;">Case Study: Kompress India | Manufacturing</p>
+<p style="font-size:28px;font-weight:800;color:#1a1a1a;margin:0 0 6px;">₹29 Cr → ₹84 Cr</p>
+<p style="font-size:15px;color:#666;margin:0 0 16px;">Engagement over 6 years</p>
+<p style="font-size:15px;color:#1a1a1a;line-height:1.8;margin:0;">Monthly sales grew from <strong>₹1.2 Cr → ₹5 Cr</strong>.<br>Production turnaround time was <strong>halved</strong>.<br>The founder went from being the bottleneck to being the strategist.</p>
+</div>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">What changed? Not the market. Not the team size. Not the product. <strong>What changed was the system inside the business.</strong> The clarity of purpose. The structure of accountability. The processes that allowed work to happen without the founder being present for every decision.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">This is not a story about motivation or hustle. It's a story about what happens when a business owner stops surviving and starts building.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0;">Your business has the same potential. The question is: are you willing to build what needs to be built?</p>`,
+quote:"I can forget about scaling up my business if I don't know how to align with my customers, my partners, my employees, and every person related to me.",
+quoteAuthor:"— CA Manan Vasa"},
+
+// ── 15 ──────────────────────────────────────────────────────
+{date:"15 May 2026",day:"Friday",theme:"🧠 Mindset — Productive vs Being Right",
+subject:"You Always Have a Choice: Be Productive — Or Be Right.",
+preview:"Which one have you been choosing? Be honest.",
+headline:"The Need to Be Right Is Costing You More Than You Think.",
+body:`<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Friday reflection. A short, sharp one.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">In every interaction — every meeting, every negotiation, every difficult conversation — you make a choice. Often unconsciously. The choice is this: <strong>Do you want to be productive, or do you want to be right?</strong></p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">These two are not always the same thing. In fact, sometimes they are exact opposites.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">You can be right about why the client is being unreasonable — and lose the account. You can be right about why your employee made a mistake — and lose their motivation. You can be right about why the strategy won't work — and miss the experiment that would have shown you the way forward.</p>
+<div style="background:#1a1a1a;padding:20px 24px;margin:22px 0;border-radius:6px;">
+<p style="font-size:15px;color:#fff;line-height:1.8;margin:0;">Being right is a <strong style="color:#CC0000;">past-tense victory</strong>. It explains what went wrong. Being productive is a <strong style="color:#CC0000;">future-tense strategy</strong>. It determines what goes right next.</p>
+</div>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Think of the last difficult conversation you had in business. Did you go in to be understood — or to understand? Did you go in to solve — or to prove? Did you leave with a result — or with a point?</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0;">This weekend, choose productivity over righteousness in at least one interaction. See what opens up.</p>`,
+quote:"You always have a choice: either to be productive or to be right.",
+quoteAuthor:"— CA Manan Vasa"},
+
+// ── 16 ──────────────────────────────────────────────────────
+{date:"16 May 2026",day:"Saturday",theme:"📋 Weekend Challenge — Calendar Audit",
+subject:"Look at Your Calendar from This Week. Be Brutally Honest.",
+preview:"What you scheduled vs. what you did tells the whole story of your business.",
+headline:"Your Calendar Doesn't Lie. Your Excuses Might.",
+body:`<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Saturday challenge. This one is for the genuinely honest among you.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Pull up your calendar from this past week. Look at what was scheduled and look at what actually happened. The gap between those two things — that gap — is the single most revealing thing about where your business stands right now.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Did the sales calls happen? Did the strategy review happen? Did the one-on-one with your key team member happen? Did the focus time you blocked for yourself actually get protected — or was it eaten up by reactive, unplanned urgencies?</p>
+<div style="background:#f5f5f5;border-left:4px solid #CC0000;padding:18px 22px;margin:22px 0;border-radius:0 6px 6px 0;">
+<p style="font-size:12px;font-weight:800;color:#CC0000;letter-spacing:.8px;text-transform:uppercase;margin:0 0 10px;">Your Weekend Audit</p>
+<p style="font-size:15px;color:#1a1a1a;line-height:1.8;margin:0;">1. How many of your scheduled blocks were completed as planned?<br>2. What knocked you off course most often?<br>3. What category of work consumed most of your unplanned time?<br>4. What would you schedule differently next week — and will you?</p>
+</div>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">The idea you have about how your time goes is almost always different from how it actually goes. This gap costs you. Not just in productivity — in revenue, in relationships, in energy.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0;">Spend 20 minutes today closing that gap. Then build next week's calendar with what you learned.</p>`,
+quote:"The idea that I have about how my time goes is very different from the reality of how my time actually goes — and this difference has a huge impact on productivity.",
+quoteAuthor:"— CA Manan Vasa"},
+
+// ── 17 ──────────────────────────────────────────────────────
+{date:"17 May 2026",day:"Sunday",theme:"💬 Sunday Reflection — The Power of Your Words",
+subject:"Your Words Are More Expensive Than You Think.",
+preview:"What you say to yourself every day is either charging you or draining you.",
+headline:"The Most Dangerous Conversation in Your Business Happens in Your Own Head.",
+body:`<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Sunday. Let's go somewhere most people never go — inside the conversation you have with yourself.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Whatever you say to yourself is either increasing your power or decreasing your power. Not sometimes. <em>Every time.</em></p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">When you say, "This week has been bad" — your brain starts filtering the week for evidence that confirms it was bad, and ignores what went well. When you say, "I don't think this client will close" — your energy in that meeting reflects that belief before you even open your mouth.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">We blindly believe whatever comes out of our mouths. And the tragedy is that most of it is self-defeating — spoken without awareness, without intention, and without realising the cost.</p>
+<div style="background:#f5f5f5;border-left:4px solid #CC0000;padding:18px 22px;margin:22px 0;border-radius:0 6px 6px 0;">
+<p style="font-size:12px;font-weight:800;color:#CC0000;letter-spacing:.8px;text-transform:uppercase;margin:0 0 10px;">Practice This Week</p>
+<p style="font-size:15px;color:#1a1a1a;line-height:1.8;margin:0;">Catch yourself in a disempowering statement. It could be "I'm terrible at sales" or "I never have enough time" or "My team never listens." Write the opposite as a question: "What would it look like if I were great at sales?" Then answer it. Your brain will find the path — but only if you give it the right question.</p>
+</div>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0;">Your words are extremely expensive. It's just that most people don't know their value yet. Start treating them like the currency they are.</p>`,
+quote:"Whatever you are saying to yourself is either increasing your power or decreasing your power.",
+quoteAuthor:"— CA Manan Vasa"},
+
+// ── 18 ──────────────────────────────────────────────────────
+{date:"18 May 2026",day:"Monday",theme:"💍 Monday Motivation — Shaadi-Wala Commitment",
+subject:"Commitment Isn't 'I'll Try.' It's Shaadi-Wala Yes.",
+preview:"There's only one kind of yes that actually counts. Here's what it looks like.",
+headline:"Stop Making Promises You Were Never Going to Keep.",
+body:`<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Happy Monday. Let's start this week with radical honesty about the word we use most carelessly in business: <em>commitment.</em></p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">What does it mean to be committed to something? Most people treat commitment as a spectrum — I'm "sort of" committed, I'm "trying to be" committed, I'm "hoping to" commit. But commitment is binary. Either you are — or you aren't.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Think of it this way: <strong>Commitment means Shaadi-wala Yes.</strong> The yes you say at your wedding. Not "I'll try to be faithful." Not "I hope to show up." A complete, no-exception, no-exit-clause, irrevocable yes.</p>
+<div style="background:#CC0000;padding:22px 26px;margin:22px 0;border-radius:6px;text-align:center;">
+<p style="font-size:16px;color:#fff;line-height:1.7;font-weight:600;margin:0;">When you make a commitment to a task, a meeting, a sales target, a conversation — <br>treat it the same way. It either happens, or it doesn't.<br>No reasons. No renegotiation. No excuses.</p>
+</div>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">This week, I want you to make fewer commitments — but make the ones you do make absolute. Clear your calendar of things you said yes to out of politeness or obligation but never genuinely intended to do.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0;">Bolte jao. Karte jao. Power badhate jao.</p>`,
+quote:"Commitment means Shaadi-wala Yes.",
+quoteAuthor:"— CA Manan Vasa"},
+
+// ── 19 ──────────────────────────────────────────────────────
+{date:"19 May 2026",day:"Tuesday",theme:"👑 Leadership — Selfish vs Self-Centred",
+subject:"A Good Leader Must Be Selfish. Here's Why.",
+preview:"There's a crucial difference between being selfish and being self-centred. Most leaders confuse them.",
+headline:"The Leadership Distinction Nobody Teaches You.",
+body:`<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">This one gets pushback every time I say it in a room. So let me say it to you, directly.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;"><strong>A leader has to be selfish in some places. You cannot be self-centred.</strong></p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Here's the distinction that changes everything:</p>
+<div style="display:flex;gap:16px;margin:22px 0;">
+<div style="flex:1;background:#f5f5f5;padding:18px;border-radius:6px;border-top:3px solid #CC0000;">
+<p style="font-size:13px;font-weight:800;color:#CC0000;text-transform:uppercase;letter-spacing:.6px;margin:0 0 10px;">Selfish (Required)</p>
+<p style="font-size:14px;color:#1a1a1a;line-height:1.7;margin:0;">Protecting your time for high-value work. Saying no to meetings that don't serve your vision. Investing in your own learning and health. Guarding your mental energy. These are non-negotiable for any leader who wants to perform at their best.</p>
+</div>
+<div style="flex:1;background:#f5f5f5;padding:18px;border-radius:6px;border-top:3px solid #1a1a1a;">
+<p style="font-size:13px;font-weight:800;color:#1a1a1a;text-transform:uppercase;letter-spacing:.6px;margin:0 0 10px;">Self-Centred (Destructive)</p>
+<p style="font-size:14px;color:#1a1a1a;line-height:1.7;margin:0;">Making every decision based on your ego. Being unable to delegate because you don't trust anyone. Taking credit, avoiding accountability. Serving your comfort at the expense of your team's growth. This is the trap.</p>
+</div>
+</div>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">The best leaders I have worked with are extremely protective of their time, their energy, and their focus — because they know that their performance is the performance of the organisation. But they are never self-centred. Their selfishness serves the mission.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0;">Where in your business are you being self-centred when you could be strategically selfish instead?</p>`,
+quote:"A leader has to be selfish in some places. You cannot be self-centred.",
+quoteAuthor:"— CA Manan Vasa"},
+
+// ── 20 ──────────────────────────────────────────────────────
+{date:"20 May 2026",day:"Wednesday",theme:"👁 Wednesday Tip — See It to Move It",
+subject:"Management Is Simple: See It. Move It.",
+preview:"You can only manage what you can see. Most founders are flying blind.",
+headline:"If You Can't See It, You Can't Move It.",
+body:`<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Wednesday tip. Today's insight is deceptively simple — and almost universally ignored.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;"><strong>Management is all about seeing and moving.</strong> That's it. If you can see what's happening in your business — really see it, with accurate data and honest reporting — you can move it. You can shift it. You can improve it.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">But if you can't see it — if you're operating on gut feeling, outdated reports, or optimistic assumptions — you are not managing. You are guessing. And guessing at scale is how businesses quietly fail.</p>
+<div style="background:#f5f5f5;border-left:4px solid #CC0000;padding:18px 22px;margin:22px 0;border-radius:0 6px 6px 0;">
+<p style="font-size:12px;font-weight:800;color:#CC0000;letter-spacing:.8px;text-transform:uppercase;margin:0 0 10px;">3 Things You Should Be Able to See — Right Now</p>
+<p style="font-size:15px;color:#1a1a1a;line-height:1.8;margin:0;">1. Your exact cash position today — not a ballpark, the number.<br>2. Your team's key result areas and whether they're on track this week.<br>3. Your pipeline: how many prospects, at what stage, with what expected close date.</p>
+</div>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">If you cannot answer those three questions in under 2 minutes today — your business has a visibility problem. And the cost of that invisible problem is compounding silently every single day.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0;">Build the dashboard. Create the visibility. Then manage.</p>`,
+quote:"Management is all about seeing and moving. I can only move what I can see.",
+quoteAuthor:"— CA Manan Vasa"},
+
+// ── 21 ──────────────────────────────────────────────────────
+{date:"21 May 2026",day:"Thursday",theme:"🏆 Real Result — 13% to 31% Conversion",
+subject:"13% to 31% Sales Conversion. Revenue ₹36 Cr to ₹120 Cr. Here's How.",
+preview:"The Candere by Kalyan Jewellers story — and what it teaches every business owner.",
+headline:"Doubling Your Conversion Rate Changes Everything.",
+body:`<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Most business owners chase more leads when conversion is the problem. More ads. More calls. More reach. But if you're converting only 1 in 8 prospects — adding more prospects just means more expensive failures at the same rate.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Today, a story that illustrates what happens when you focus on the right lever.</p>
+<div style="background:#f5f5f5;border-radius:6px;padding:22px 26px;margin:22px 0;">
+<p style="font-size:12px;font-weight:800;color:#CC0000;letter-spacing:.8px;text-transform:uppercase;margin:0 0 14px;">Case Study: Candere by Kalyan Jewellers | Online Retail</p>
+<p style="font-size:28px;font-weight:800;color:#1a1a1a;margin:0 0 6px;">13% → 31%</p>
+<p style="font-size:15px;color:#666;margin:0 0 16px;">Sales conversion rate — over 3 years of structured work</p>
+<p style="font-size:15px;color:#1a1a1a;line-height:1.8;margin:0;">Revenue grew from <strong>₹36 Cr → ₹120 Cr</strong>.<br>Sales conversion <strong>more than doubled</strong>.<br>Built through system, process, and structured team accountability — not by spending more on marketing.</p>
+</div>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">The result was not achieved by adding budget. It was achieved by building the systems that turn interested prospects into customers — reliably, repeatedly, without founder involvement in every deal.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Every 1% improvement in your conversion rate has a compounding effect on revenue. If you have 100 meetings a month and close 15%, going to 20% is 5 more clients per month. Annualised. Without spending a single rupee more on acquisition.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0;">What is your current conversion rate? Do you even know?</p>`,
+quote:"Every year I must always increase 40% of sales so that I can afford to lose the bottom 20% every year.",
+quoteAuthor:"— CA Manan Vasa"},
+
+// ── 22 ──────────────────────────────────────────────────────
+{date:"22 May 2026",day:"Friday",theme:"🔥 Friday Fire — Sales Is Your Gangotri",
+subject:"Sales Isn't a Department. It's the Gangotri of Everything.",
+preview:"Everything in your business flows from this one source. Are you treating it that way?",
+headline:"If Sales Is Not Your Priority, Nothing Else Can Be Either.",
+body:`<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Friday. Let's talk about the thing most business owners avoid thinking about clearly: sales.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Sales is the Origin. The Genesis. The Gangotri — the source river from which the entire Ganga flows. Every team member you can afford, every system you can build, every investment you can make, every vision you can pursue — it is all downstream from sales.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">And yet, here is what I observe in most businesses: the founder has a complicated relationship with selling. Maybe it feels pushy. Maybe there's a fear of rejection. Maybe there's a belief that "good work should sell itself." And so sales becomes an afterthought — something that happens when everything else is sorted.</p>
+<div style="background:#CC0000;padding:22px 26px;margin:22px 0;border-radius:6px;">
+<p style="font-size:16px;color:#fff;line-height:1.7;font-weight:600;margin:0 0 12px;">Everything else is NEVER sorted. Not without sales first.</p>
+<p style="font-size:14px;color:#ffcccc;line-height:1.7;margin:0;">If you don't have the attitude to sell, why are you going to that meeting? If you're not sure the customer will say yes — that's your preparation problem, not theirs.</p>
+</div>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">This weekend, I want you to ask yourself honestly: <strong>What is my relationship with selling?</strong> Is it something I love, something I tolerate, or something I avoid? The answer to that question explains a lot about where your business is right now.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0;">Till the time you don't become a besharam bechu — your business will always have a ceiling.</p>`,
+quote:"Sales is the Origin; it is the Genesis; it is the Gangotri; it is the starting point and everything in the business.",
+quoteAuthor:"— CA Manan Vasa"},
+
+// ── 23 ──────────────────────────────────────────────────────
+{date:"23 May 2026",day:"Saturday",theme:"🗓 One Week Is Enough",
+subject:"One Week. That's All You Need to Turn Things Around.",
+preview:"Seriously. Seven days. But only if you're willing to see your business clearly.",
+headline:"Stop Waiting for the Right Month to Fix Your Business.",
+body:`<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Saturday morning thought. A short one — but an important one.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">One week is good enough to turn around your situation. Seven days. Not seven months. Not after the next quarter. Not when you have more capital or more time or a better team. Right now. This coming week.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">I say this not as motivation. I say it as a practical observation from working with 1,500+ businesses over more than two decades. The businesses that shifted fastest were not the ones with the best resources. They were the ones where the founder made a clear decision about what this week would mean — and then executed on it with complete commitment.</p>
+<div style="background:#f5f5f5;border-left:4px solid #CC0000;padding:18px 22px;margin:22px 0;border-radius:0 6px 6px 0;">
+<p style="font-size:12px;font-weight:800;color:#CC0000;letter-spacing:.8px;text-transform:uppercase;margin:0 0 10px;">What Would a Turnaround Week Look Like?</p>
+<p style="font-size:15px;color:#1a1a1a;line-height:1.8;margin:0;">• 5 sales conversations you've been delaying<br>• One difficult people decision you've been avoiding<br>• One financial clarity session with yourself<br>• One system or process documented that currently lives only in your head<br>• 3 days starting at a fixed time with zero reactive email in the first 90 minutes</p>
+</div>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0;">That's not a magic week. That's a disciplined one. And discipline, consistently applied, is what business growth actually looks like.</p>`,
+quote:"One week is good enough for me to turn around my things.",
+quoteAuthor:"— CA Manan Vasa"},
+
+// ── 24 ──────────────────────────────────────────────────────
+{date:"24 May 2026",day:"Sunday",theme:"🧘 Sunday Reflection — Health & Participation",
+subject:"Health Is Not About the Gym. It's About Participation.",
+preview:"This Sunday, let's talk about something most business owners treat as optional.",
+headline:"Your Business Cannot Grow Beyond the Health of Its Founder.",
+body:`<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Sunday reflection. Today, something different — your health.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Not in the gym-and-diet sense. In the deeper sense.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;"><strong>Health is a function of participation in life.</strong> When you are genuinely engaged — in your work, your relationships, your learning, your body — health follows. When you withdraw from life — when you operate on autopilot, when you stop being curious, when you only react — your health deteriorates, often silently.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">The most successful founders I've worked with are not the ones who run marathons. They are the ones who are <em>alive</em> to what they're doing. They notice things. They are present in conversations. They have energy because their work gives them energy — not because they've hacked sleep or taken the right supplement.</p>
+<div style="background:#f5f5f5;border-left:4px solid #CC0000;padding:18px 22px;margin:22px 0;border-radius:0 6px 6px 0;">
+<p style="font-size:12px;font-weight:800;color:#CC0000;letter-spacing:.8px;text-transform:uppercase;margin:0 0 10px;">Honest Questions for This Sunday</p>
+<p style="font-size:15px;color:#1a1a1a;line-height:1.8;margin:0;">• Am I genuinely present in the important conversations of my life?<br>• Do I have energy left at the end of a workday — or am I just surviving to the weekend?<br>• What is draining me that I have been choosing not to address?<br>• What would it look like to fully participate in my own life this week?</p>
+</div>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0;">Birds can fly because they are alive. So can your business — but only if its founder is.</p>`,
+quote:"Health is a function of participation in life.",
+quoteAuthor:"— CA Manan Vasa"},
+
+// ── 25 ──────────────────────────────────────────────────────
+{date:"25 May 2026",day:"Monday",theme:"💪 Monday Motivation — No Agenda No Meeting",
+subject:"No Agenda, No Meeting. A Rule That Will Save Your Week.",
+preview:"Start enforcing this one rule and watch what happens to your calendar.",
+headline:"The Meeting That Could Have Been an Email — and Wasn't.",
+body:`<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Happy Monday. This week's opening rule is simple, non-negotiable, and will immediately recover several hours of your life: <strong>No Agenda, No Meeting.</strong></p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Most meetings exist because someone wanted to feel like they were "doing something." They don't have a clear outcome. They don't have a specific question to answer or decision to make. They are socialised busyness — activity that looks productive but produces nothing.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Start applying this rule immediately — with your team, with your clients, with yourself. Every meeting must have: a clear purpose, specific questions to be answered, and a defined outcome at the end. If you can't state those three things before the meeting starts, the meeting should not start.</p>
+<div style="background:#1a1a1a;padding:20px 24px;margin:22px 0;border-radius:6px;">
+<p style="font-size:15px;color:#fff;line-height:1.8;margin:0;">If you do not know where to spend your time, <strong style="color:#CC0000;">there are enough people in the world who will decide for you</strong> where you need to spend it. Protect your time with this rule.</p>
+</div>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Before every meeting request you receive this week, ask: "What is the agenda? What decision do we need to make? What will be different after this meeting is over?" If the answer isn't clear — decline, or ask for the agenda first.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0;">Your time is your most scarce resource. Guard it like the asset it is.</p>`,
+quote:"If I do not know where to spend my time, there are enough people in the world who will decide for me where I need to spend it.",
+quoteAuthor:"— CA Manan Vasa"},
+
+// ── 26 ──────────────────────────────────────────────────────
+{date:"26 May 2026",day:"Tuesday",theme:"🔗 Alignment — Moment to Moment",
+subject:"You Can't Scale What Isn't Aligned.",
+preview:"Alignment isn't a one-time conversation. It's moment to moment. Here's what that means.",
+headline:"The Invisible Force That Determines Whether Your Business Grows or Fragments.",
+body:`<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">There is a word I use more than almost any other in my work with founders. It isn't productivity. It isn't sales. It isn't systems — though all of those matter deeply.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">The word is <strong>alignment.</strong></p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Alignment means that what you believe, what you say, what your team does, and what your customers experience are all pointing in the same direction. When they are — growth feels almost effortless. When they aren't — every day feels like pushing a boulder uphill.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">The most common misunderstanding I see is that founders treat alignment as a one-time conversation. "We had a team offsite. We all agreed on the vision. We're aligned." And then six months later, they can't understand why the team is pulling in different directions.</p>
+<div style="background:#f5f5f5;border-left:4px solid #CC0000;padding:18px 22px;margin:22px 0;border-radius:0 6px 6px 0;">
+<p style="font-size:15px;color:#1a1a1a;line-height:1.8;margin:0;font-weight:600;">Alignment is not an event. It is a practice. It happens moment to moment — in every meeting, every decision, every conversation, every hire, every client interaction.</p>
+</div>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">I can forget about scaling my business if I don't know how to align with my customers, my partners, my employees, my stakeholders — and every person related to me. Scaling misalignment just scales the chaos.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0;">This week: where is the most critical misalignment in your business — and what one conversation would begin to address it?</p>`,
+quote:"Alignment is always moment to moment to moment.",
+quoteAuthor:"— CA Manan Vasa"},
+
+// ── 27 ──────────────────────────────────────────────────────
+{date:"27 May 2026",day:"Wednesday",theme:"📝 Wednesday Tip — Write Goals in Past Tense",
+subject:"Write Your Goals in the Past Tense. Here's Why It Works.",
+preview:"Your brain responds very differently to 'I achieved' vs 'I want to'. This is the science of it.",
+headline:"The Simplest Brain Hack for Achieving What You Set Out to Do.",
+body:`<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Wednesday tip. Unusually simple. Surprisingly powerful.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">When you write a goal in the future tense — "I want to close 10 clients this month" — your brain registers it as a desire. Something to hope for. And hope, while pleasant, does not trigger the neural pathways that generate action.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Now write the same goal in the past tense: <em>"I closed 10 clients in May 2026. Here's how I did it..."</em></p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Something different happens. Your brain — which cannot fully distinguish between vivid imagination and reality — starts working on the <em>how.</em> It begins searching for evidence. It starts generating approaches. It gets curious. The shift from desire to reflection triggers a completely different cognitive mode.</p>
+<div style="background:#CC0000;padding:22px 26px;margin:22px 0;border-radius:6px;text-align:center;">
+<p style="font-size:16px;color:#fff;font-weight:700;line-height:1.6;margin:0;">"Results are always to be written in the past tense —<br>so that your brain starts thinking: isko kiya kaise?"</p>
+</div>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Try it now. Take your most important goal for June. Write it as if it has already happened. Then write 5 things you "did" to achieve it. Notice how your thinking immediately becomes more concrete, more action-oriented, more real.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0;">This is not magical thinking. This is purposeful thinking — which is far more powerful.</p>`,
+quote:"Results are always to be written in the past tense — so that your brain starts thinking: isko kiya kaise?",
+quoteAuthor:"— CA Manan Vasa"},
+
+// ── 28 ──────────────────────────────────────────────────────
+{date:"28 May 2026",day:"Thursday",theme:"🏆 Real Result — ₹250 Cr to ₹400 Cr",
+subject:"18 New Customers in 4 Months. ₹250 Cr to ₹400 Cr in Revenue.",
+preview:"The Amjey Chemtrade story — and why the numbers are less important than the method.",
+headline:"Growth Without Chaos. The System Behind the Numbers.",
+body:`<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Here is a result from a client engagement that illustrates what structured work inside a business actually looks like.</p>
+<div style="background:#f5f5f5;border-radius:6px;padding:22px 26px;margin:22px 0;">
+<p style="font-size:12px;font-weight:800;color:#CC0000;letter-spacing:.8px;text-transform:uppercase;margin:0 0 14px;">Case Study: Amjey Chemtrade | Chemical Trading</p>
+<p style="font-size:28px;font-weight:800;color:#1a1a1a;margin:0 0 6px;">₹250 Cr → ₹400 Cr</p>
+<p style="font-size:15px;color:#666;margin:0 0 16px;">Engagement over 14 months</p>
+<p style="font-size:15px;color:#1a1a1a;line-height:1.8;margin:0;">18 new customers acquired in just 4 months.<br>Profitability improved by <strong>0.8%</strong> — significant at this scale.<br>Revenue architecture rebuilt to grow without founder bottleneck.</p>
+</div>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Here's what most people see in numbers like these: a big, impressive result. What I want you to see is the <em>method.</em> 18 new customers in 4 months did not happen because the team worked harder. It happened because they built a repeatable, system-driven sales process — one that could operate without the founder closing every deal personally.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">The profitability improvement happened because someone sat with the numbers honestly, without the defensive self-protection that prevents most founders from seeing what the data actually says.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Any problem in any organisation can always fall under strategy, structure, system, process, person, or communication. Find the real issue — address it structurally — and results follow.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0;">Which category does your biggest current business problem live in?</p>`,
+quote:"Any problem in any organisation can always fall under strategy, structure, system, process, person or communication.",
+quoteAuthor:"— CA Manan Vasa"},
+
+// ── 29 ──────────────────────────────────────────────────────
+{date:"29 May 2026",day:"Friday",theme:"🔥 Friday Fire — The 40% Growth Formula",
+subject:"Grow 40% Every Year So You Can Afford to Lose the Bottom 20%.",
+preview:"This is the math of elite, sustainable business growth. And most people have it backwards.",
+headline:"The Counter-Intuitive Math That Separates Great Businesses from Average Ones.",
+body:`<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Last Friday of May. Let's end the month with something that will change how you think about growth — permanently.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;"><strong>Every year, you must increase your sales by at least 40% — so that you can afford to let go of the bottom 20%.</strong></p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Let me unpack this. Most business owners are terrified of losing clients. So they hold on to every client — the difficult ones, the low-margin ones, the ones who disrespect their team, the ones who pay late and complain constantly. They do this because they can't afford to lose the revenue.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">But here's the trap: <em>the clients you're afraid to lose are exactly the ones preventing you from growing.</em> They consume disproportionate time, energy, and emotional bandwidth — leaving you too exhausted to pursue the clients who would actually transform your business.</p>
+<div style="background:#CC0000;padding:22px 26px;margin:22px 0;border-radius:6px;">
+<p style="font-size:16px;color:#fff;font-weight:700;line-height:1.7;margin:0;">When you grow 40%, you create breathing room. You can exit the bottom 20% of clients without financial fear. You upgrade the quality of your business — not just the quantity. And the work becomes more energising, not more exhausting.</p>
+</div>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">This is not theory. This is the operating principle that keeps great businesses great. Growth isn't just about adding — it's about having the courage to subtract what's no longer serving you.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0;">What would your business look like if you lost your most difficult 20% and replaced them with the right 20%?</p>`,
+quote:"Every year I must always increase 40% of sales so that I can afford to lose the bottom 20% every year.",
+quoteAuthor:"— CA Manan Vasa"},
+
+// ── 30 ──────────────────────────────────────────────────────
+{date:"30 May 2026",day:"Saturday",theme:"⚙️ The Make It Happen Framework©",
+subject:"Time. Focus. Clarity. Reality. The Four Habits That Change Everything.",
+preview:"Here's the framework behind 21 years of business transformation work.",
+headline:"What Is the Make It Happen Framework© — And Why Does It Work?",
+body:`<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Saturday. And since you're reading this on a weekend — you're clearly someone who takes their growth seriously. So let me give you something substantive today.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">The Make It Happen Framework© is the model that sits at the heart of everything I do at Altus Corp. It is the result of 21+ years of working inside 1,500+ businesses across 200+ industries. And it rests on a single, deceptively simple insight:</p>
+<p style="font-size:17px;color:#CC0000;font-weight:700;line-height:1.6;margin:0 0 22px;text-align:center;">When a person develops a specific relationship with Time, Focus, Clarity and Reality — any result can be produced.</p>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:0 0 22px;">
+<div style="background:#f5f5f5;padding:18px;border-radius:6px;border-top:3px solid #CC0000;">
+<p style="font-size:13px;font-weight:800;color:#CC0000;text-transform:uppercase;letter-spacing:.6px;margin:0 0 8px;">⏰ Time</p>
+<p style="font-size:14px;color:#1a1a1a;line-height:1.65;margin:0;">Not time management as you know it. A fundamentally different relationship with time — as the most finite and valuable resource available to you.</p>
+</div>
+<div style="background:#f5f5f5;padding:18px;border-radius:6px;border-top:3px solid #CC0000;">
+<p style="font-size:13px;font-weight:800;color:#CC0000;text-transform:uppercase;letter-spacing:.6px;margin:0 0 8px;">🎯 Focus</p>
+<p style="font-size:14px;color:#1a1a1a;line-height:1.65;margin:0;">The ability to do one thing with your complete attention — not multitasking, not context-switching. Singular, powerful, undivided focus.</p>
+</div>
+<div style="background:#f5f5f5;padding:18px;border-radius:6px;border-top:3px solid #1a1a1a;">
+<p style="font-size:13px;font-weight:800;color:#1a1a1a;text-transform:uppercase;letter-spacing:.6px;margin:0 0 8px;">🔍 Clarity</p>
+<p style="font-size:14px;color:#1a1a1a;line-height:1.65;margin:0;">Knowing exactly what needs to happen, in what order, with what priority. No ambiguity. No confusion about what matters most right now.</p>
+</div>
+<div style="background:#f5f5f5;padding:18px;border-radius:6px;border-top:3px solid #1a1a1a;">
+<p style="font-size:13px;font-weight:800;color:#1a1a1a;text-transform:uppercase;letter-spacing:.6px;margin:0 0 8px;">📊 Reality</p>
+<p style="font-size:14px;color:#1a1a1a;line-height:1.65;margin:0;">Seeing your business, your numbers, and your situation as they actually are — not as you hope or fear they are. Unfiltered truth as a foundation for action.</p>
+</div>
+</div>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0;">Four variables. One framework. Infinite application. When these four operate as habits — not as concepts you read about, but as the actual structure of your day — business growth stops being a hope and starts being a predictable outcome.</p>`,
+quote:"When a person develops a specific relationship with Time, Focus, Clarity and Reality — any result can be produced.",
+quoteAuthor:"— CA Manan Vasa"},
+
+// ── 31 ──────────────────────────────────────────────────────
+{date:"31 May 2026",day:"Sunday",theme:"🌅 Reset — What Baggage Are You Dropping?",
+subject:"Before You Move Forward — What Are You Willing to Put Down?",
+preview:"One important question that most business owners never ask themselves.",
+headline:"You Cannot Carry Old Baggage Into New Growth.",
+body:`<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Before stepping into a new chapter — whether that is a new month, a new quarter, or simply a new week — there is a question most business owners skip entirely. Not because it is complicated. Because it is uncomfortable.</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;"><strong>What baggage do you need to put down before you move forward?</strong></p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">Not "what should I add?" Not "what should I plan?" But what do you need to <em>release</em> — the grudge from a difficult client interaction, the self-criticism about a deal you didn't close, the anxiety about a decision you've been avoiding, the weight of an employee situation you've left unresolved, the guilt of the commitments you didn't keep to yourself?</p>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0 0 18px;">You cannot carry yesterday's baggage into tomorrow's growth. The two simply don't fit in the same bag.</p>
+<div style="background:#f5f5f5;border-left:4px solid #CC0000;padding:18px 22px;margin:22px 0;border-radius:0 6px 6px 0;">
+<p style="font-size:12px;font-weight:800;color:#CC0000;letter-spacing:.8px;text-transform:uppercase;margin:0 0 12px;">5 Honest Questions for Your Reset</p>
+<p style="font-size:15px;color:#1a1a1a;line-height:2;margin:0;">1. What do I need to forgive myself for?<br>2. Who do I need to genuinely forgive?<br>3. What survival decision have I been making that I now choose to replace with a growth decision?<br>4. What commitment did I break to myself — and what will I do differently?<br>5. What is the ONE thing that, if I did consistently, would change everything?</p>
+</div>
+<p style="font-size:16px;color:#1a1a1a;line-height:1.85;margin:0;">A new game begins the moment you decide to play it differently. Step onto the field — and play it fully.</p>`,
+quote:"What baggage do I need to drop before I enter the next chapter?",
+quoteAuthor:"— CA Manan Vasa"}
+
+]; // end emails array
+
+// ─────────────────────────────────────────────────────────────
+// EMAIL HTML GENERATOR
+// ─────────────────────────────────────────────────────────────
+function generateEmailHTML(e) {
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>{{contact.FIRSTNAME}}, ${e.subject}</title>
+</head>
+<body style="margin:0;padding:0;background:#f2f2f2;font-family:Georgia,'Times New Roman',serif;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f2f2f2;">
+<tr><td align="center" style="padding:30px 16px;">
+
+<!-- WRAPPER -->
+<table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;width:100%;background:#ffffff;border-radius:2px;overflow:hidden;box-shadow:0 2px 12px rgba(0,0,0,0.08);">
+
+<!-- RED TOP BAR -->
+<tr><td style="background:#CC0000;height:5px;line-height:5px;font-size:5px;">&nbsp;</td></tr>
+
+<!-- HEADER -->
+<tr>
+<td style="background:#111111;padding:24px 36px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr>
+<td>
+<img src="${LOGO}" alt="Altus Corp" height="38" style="display:block;height:38px;" onerror="this.style.display='none'">
+</td>
+<td align="right" style="vertical-align:middle;">
+<p style="margin:0;font-family:Arial,sans-serif;font-size:11px;color:#888888;text-transform:uppercase;letter-spacing:1px;">From the desk of</p>
+<p style="margin:4px 0 0;font-family:Arial,sans-serif;font-size:13px;color:#ffffff;font-weight:700;letter-spacing:.5px;">CA Manan Vasa</p>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+
+<!-- HERO HEADLINE -->
+<tr>
+<td style="padding:40px 36px 10px;">
+<h1 style="margin:0;font-family:Georgia,'Times New Roman',serif;font-size:28px;font-weight:700;color:#111111;line-height:1.35;letter-spacing:-.3px;">${e.headline}</h1>
+</td>
+</tr>
+
+<!-- RED UNDERLINE -->
+<tr>
+<td style="padding:14px 36px 0;">
+<table role="presentation" cellpadding="0" cellspacing="0" border="0">
+<tr><td style="background:#CC0000;height:3px;width:48px;line-height:3px;font-size:3px;">&nbsp;</td></tr>
+</table>
+</td>
+</tr>
+
+<!-- PERSONALISED GREETING -->
+<tr>
+<td style="padding:28px 36px 0px;">
+<p style="margin:0;font-family:Georgia,'Times New Roman',serif;font-size:16px;color:#1a1a1a;line-height:1.85;">Hi <strong>{{contact.FIRSTNAME}}</strong>,</p>
+</td>
+</tr>
+
+<!-- BODY CONTENT -->
+<tr>
+<td style="padding:16px 36px 10px;">
+${e.body}
+</td>
+</tr>
+
+<!-- QUOTE BLOCK -->
+<tr>
+<td style="padding:10px 36px 28px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#111111;border-radius:4px;">
+<tr>
+<td style="padding:24px 28px;">
+<p style="margin:0 0 4px;font-family:Arial,sans-serif;font-size:10px;font-weight:700;color:#CC0000;text-transform:uppercase;letter-spacing:1.2px;">Manan's One-Liner</p>
+<p style="margin:10px 0 0;font-family:Georgia,'Times New Roman',serif;font-size:17px;color:#ffffff;line-height:1.65;font-style:italic;">"${e.quote}"</p>
+<p style="margin:14px 0 0;font-family:Arial,sans-serif;font-size:12px;color:#888888;font-weight:700;">${e.quoteAuthor}</p>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+
+<!-- DIVIDER -->
+<tr>
+<td style="padding:0 36px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr><td style="border-top:1px solid #eeeeee;height:1px;line-height:1px;font-size:1px;">&nbsp;</td></tr>
+</table>
+</td>
+</tr>
+
+<!-- PSO CTA -->
+<tr>
+<td style="padding:32px 36px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#CC0000;border-radius:4px;">
+<tr>
+<td style="padding:30px 28px;" align="center">
+<p style="margin:0 0 4px;font-family:Arial,sans-serif;font-size:11px;font-weight:700;color:#ffcccc;text-transform:uppercase;letter-spacing:1.2px;">Free · 3.5 Hours · Zoom or In-Person</p>
+<h2 style="margin:10px 0 6px;font-family:Georgia,'Times New Roman',serif;font-size:22px;color:#ffffff;line-height:1.35;">Join the Productivity Shastra Orientation (PSO)</h2>
+<p style="margin:0 0 20px;font-family:Arial,sans-serif;font-size:14px;color:#ffeeee;line-height:1.7;">Experience the Make It Happen Framework© live with CA Manan Vasa.<br>Double your business without doubling your involvement — for free.</p>
+<table role="presentation" cellpadding="0" cellspacing="0" border="0">
+<tr>
+<td style="background:#ffffff;border-radius:3px;">
+<a href="${PSO}" style="display:inline-block;padding:14px 32px;font-family:Arial,sans-serif;font-size:14px;font-weight:800;color:#CC0000;text-decoration:none;letter-spacing:.5px;text-transform:uppercase;">REGISTER FOR FREE →</a>
+</td>
+</tr>
+</table>
+<p style="margin:16px 0 0;font-family:Arial,sans-serif;font-size:12px;color:#ffdddd;">📍 C-6, Gambhir Estates, Goregaon East, Mumbai &nbsp;|&nbsp; 💻 Also on Zoom</p>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+
+<!-- FOOTER -->
+<tr>
+<td style="background:#f5f5f5;padding:28px 36px;border-top:1px solid #e8e8e8;">
+
+<!-- Social Icons -->
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr>
+<td align="center" style="padding-bottom:18px;">
+<a href="${IG}" style="font-family:Arial,sans-serif;font-size:12px;font-weight:700;color:#CC0000;text-decoration:none;margin:0 10px;">Instagram</a>
+<span style="color:#cccccc;">|</span>
+<a href="${LI}" style="font-family:Arial,sans-serif;font-size:12px;font-weight:700;color:#CC0000;text-decoration:none;margin:0 10px;">LinkedIn</a>
+<span style="color:#cccccc;">|</span>
+<a href="${FB}" style="font-family:Arial,sans-serif;font-size:12px;font-weight:700;color:#CC0000;text-decoration:none;margin:0 10px;">Facebook</a>
+<span style="color:#cccccc;">|</span>
+<a href="${YT}" style="font-family:Arial,sans-serif;font-size:12px;font-weight:700;color:#CC0000;text-decoration:none;margin:0 10px;">YouTube</a>
+</td>
+</tr>
+<tr>
+<td align="center" style="padding-bottom:16px;">
+<a href="https://altuscorp.in" style="font-family:Arial,sans-serif;font-size:11px;font-weight:700;color:#CC0000;text-decoration:none;margin:0 8px;">altuscorp.in</a>
+<span style="color:#cccccc;">|</span>
+<a href="https://mananvasa.com" style="font-family:Arial,sans-serif;font-size:11px;font-weight:700;color:#CC0000;text-decoration:none;margin:0 8px;">mananvasa.com</a>
+<span style="color:#cccccc;">|</span>
+<a href="https://businessscaleupshastra.com" style="font-family:Arial,sans-serif;font-size:11px;font-weight:700;color:#CC0000;text-decoration:none;margin:0 8px;">businessscaleupshastra.com</a>
+<span style="color:#cccccc;">|</span>
+<a href="https://productivityshastra.com" style="font-family:Arial,sans-serif;font-size:11px;font-weight:700;color:#CC0000;text-decoration:none;margin:0 8px;">productivityshastra.com</a>
+</td>
+</tr>
+<tr>
+<td align="center" style="padding-bottom:12px;">
+<p style="margin:0;font-family:Arial,sans-serif;font-size:12px;color:#666666;line-height:1.7;">
+<strong style="color:#111111;">Altus Corp</strong> &nbsp;·&nbsp; C-6, Sacred Space, Gambhir Estates, Goregaon East, Mumbai 400 063<br>
+📞 <a href="tel:+919372541410" style="color:#666666;text-decoration:none;">93725 41410</a> &nbsp;/&nbsp; <a href="tel:+917798232377" style="color:#666666;text-decoration:none;">77982 32377</a> &nbsp;·&nbsp; <a href="mailto:support@unleashed.in" style="color:#666666;text-decoration:none;">support@unleashed.in</a>
+</p>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p style="margin:0;font-family:Arial,sans-serif;font-size:11px;color:#aaaaaa;line-height:1.6;">You're receiving this because you registered for Productivity Shastra.<br>
+<a href="#" style="color:#aaaaaa;">Unsubscribe</a> &nbsp;·&nbsp; <a href="https://altuscorp.in" style="color:#aaaaaa;">Visit Altus Corp</a></p>
+</td>
+</tr>
+</table>
+
+</td>
+</tr>
+
+<!-- RED BOTTOM BAR -->
+<tr><td style="background:#CC0000;height:5px;line-height:5px;font-size:5px;">&nbsp;</td></tr>
+
+</table>
+<!-- END WRAPPER -->
+
+</td></tr>
+</table>
+</body>
+</html>`;
+}
+
+// ─────────────────────────────────────────────────────────────
+// COPY ENGINE — instant green feedback, no modal
+// ─────────────────────────────────────────────────────────────
+function smartCopy(text, btnEl, label) {
+  const doFeedback = () => {
+    if (!btnEl) return;
+    const orig = btnEl.innerHTML;
+    btnEl.innerHTML = label || 'COPIED ✓';
+    btnEl.classList.add('copied');
+    setTimeout(() => { btnEl.innerHTML = orig; btnEl.classList.remove('copied'); }, 2200);
+  };
+
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(doFeedback).catch(() => fallbackCopy(text, btnEl, label));
+  } else {
+    fallbackCopy(text, btnEl, label);
+  }
+}
+
+function fallbackCopy(text, btnEl, label) {
+  const ta = document.getElementById('_cpta');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.top = '0';
+  ta.style.opacity = '1';
+  ta.focus();
+  ta.select();
+  try {
+    document.execCommand('copy');
+    const orig = btnEl ? btnEl.innerHTML : '';
+    if (btnEl) {
+      btnEl.innerHTML = label || 'COPIED ✓';
+      btnEl.classList.add('copied');
+      setTimeout(() => { btnEl.innerHTML = orig; btnEl.classList.remove('copied'); }, 2200);
+    }
+  } catch(e) {
+    alert('Please press Ctrl+C to copy.');
+  }
+  ta.style.position = 'fixed';
+  ta.style.top = '-9999px';
+  ta.style.opacity = '0';
+}
+
+// ─────────────────────────────────────────────────────────────
+// SIDEBAR
+// ─────────────────────────────────────────────────────────────
+let current = 0;
+
+function renderSidebar() {
+  document.getElementById('sidebar').innerHTML = emails.map((e, i) => `
+    <div class="s-item${i===0?' active':''}" onclick="selectEmail(${i})">
+      <div class="s-num">Email ${String(i+1).padStart(2,'0')} &nbsp;·&nbsp; ${e.day}</div>
+      <div class="s-day">${e.date}</div>
+      <div class="s-theme">${e.theme}</div>
+    </div>`).join('');
+}
+
+function selectEmail(i) {
+  current = i;
+  document.querySelectorAll('.s-item').forEach((el,idx) => el.classList.toggle('active', idx===i));
+  document.querySelectorAll('.s-item')[i].scrollIntoView({block:'nearest'});
+  renderMain(i);
+}
+
+// ─────────────────────────────────────────────────────────────
+// MAIN PANEL RENDER
+// ─────────────────────────────────────────────────────────────
+function renderMain(i) {
+  const e = emails[i];
+  const emailHTML = generateEmailHTML(e);
+  const subjectFull = `{{contact.FIRSTNAME}}, ${e.subject}`;
+
+  document.getElementById('main').innerHTML = `
+    <div class="email-card">
+
+      <!-- CARD HEADER -->
+      <div class="card-head">
+        <div class="card-head-top">
+          <div class="email-num">${String(i+1).padStart(2,'0')}</div>
+          <div class="email-meta-right">
+            <div class="email-date">${e.day} &nbsp;·&nbsp; ${e.date} &nbsp;·&nbsp; ${e.theme}</div>
+            <div class="email-headline-label">${e.headline}</div>
+          </div>
+        </div>
+
+        <!-- SUBJECT LINE -->
+        <div class="field-row">
+          <div class="field-label">Subject Line</div>
+          <div class="field-value">
+            <span class="brevo-tag">{{contact.FIRSTNAME}}</span><strong>${e.subject}</strong>
+          </div>
+          <button class="copy-btn" onclick="smartCopy('${subjectFull.replace(/'/g,"\\'")}', this, 'COPIED ✓')">COPY</button>
+        </div>
+
+        <!-- PREVIEW TEXT -->
+        <div class="field-row">
+          <div class="field-label">Preview Text</div>
+          <div class="field-value">${e.preview}</div>
+          <button class="copy-btn" onclick="smartCopy('${e.preview.replace(/'/g,"\\'")}', this, 'COPIED ✓')">COPY</button>
+        </div>
+
+        <!-- FROM -->
+        <div class="field-row" style="margin-bottom:0;">
+          <div class="field-label">From</div>
+          <div class="field-value">CA Manan Vasa &lt;support@unleashed.in&gt;</div>
+        </div>
+
+        <!-- COPY HTML BTN -->
+        <button class="copy-html-btn" id="html-btn-${i}" onclick="copyEmailHTML(${i})">
+          <span class="btn-icon">&#10064;</span> COPY FULL EMAIL HTML — PASTE INTO BREVO
+        </button>
+      </div>
+
+      <!-- LIVE PREVIEW -->
+      <div class="preview-section">
+        <div class="preview-label-bar">
+          <span>Live Preview</span>
+          <strong>Email ${i+1} of 31</strong>
+        </div>
+        <iframe class="preview-frame" id="pf-${i}" sandbox="allow-same-origin"></iframe>
+      </div>
+
+    </div>`;
+
+  // Write iframe
+  const frame = document.getElementById(`pf-${i}`);
+  frame.contentDocument.open();
+  frame.contentDocument.write(emailHTML);
+  frame.contentDocument.close();
+}
+
+function copyEmailHTML(i) {
+  const html = generateEmailHTML(emails[i]);
+  const btn = document.getElementById(`html-btn-${i}`);
+  const origHTML = btn.innerHTML;
+  smartCopy(html, btn, '&#10003; COPIED — NOW PASTE INTO BREVO');
+}
+
+// Init
+renderSidebar();
+selectEmail(0);
+</script>
+</body>
+</html>
